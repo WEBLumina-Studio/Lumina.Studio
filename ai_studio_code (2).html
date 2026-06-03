@@ -1,0 +1,1764 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lumina Studio | Sua marca brilhando no digital</title>
+    
+    <!-- Meta Tags de SEO -->
+    <meta name="description" content="Especialista em criação de sites profissionais de alto padrão e landing pages estratégicas de alta conversão para empresas, profissionais liberais e empreendedores pioneiros.">
+    <meta name="keywords" content="criar site profissional, landing page de alta conversão, agência premium, design de luxo, presença comercial no google">
+    <meta name="author" content="Lumina Studio">
+    
+    <!-- Integração do Tailwind CSS via CDN com personalização -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            black: '#0F0F0F',
+                            darkGray: '#141414',
+                            gold: '#D4AF37',
+                            lightGold: '#FFF8DC',
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        display: ['Space Grotesk', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+
+    <!-- Fontes Premium do Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet font-display font-sans">
+    
+    <!-- Ícones Lucide -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <!-- Estilos customizados extras (Transições, efeitos e customização de scrollbar) -->
+    <style>
+        .gold-gradient-bg {
+            background: linear-gradient(135deg, #D4AF37 0%, #FFF8DC 50%, #D4AF37 100%);
+            background-size: 200% auto;
+            transition: 0.5s;
+        }
+        .gold-gradient-bg:hover {
+            background-position: right center;
+        }
+        .glassmorphism {
+            background: rgba(20, 20, 20, 0.75);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid rgba(212, 175, 55, 0.15);
+        }
+        /* Custom scrollbar matching brand colors */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #0F0F0F;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #D4AF37;
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #FFF8DC;
+        }
+        .fade-in {
+            animation: fadeIn 1s ease-out forwards;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        /* Hidden elements utility */
+        .hidden-element {
+            display: none !important;
+        }
+    </style>
+</head>
+<body class="bg-brand-black text-gray-100 font-sans antialiased overflow-x-hidden selection:bg-brand-gold/30 selection:text-white">
+
+    <!-- HEADER FIXO -->
+    <header id="main-header" class="fixed top-0 left-0 w-full z-50 transition-all duration-300 py-5">
+        <div class="max-w-7xl mx-auto px-6 flex items-center justify-between">
+            
+            <!-- Logo area -->
+            <a href="#inicio" class="flex items-center gap-2.5 group">
+                <div class="w-10 h-10 rounded-full border border-brand-gold flex items-center justify-center bg-gradient-to-tr from-brand-black to-zinc-900 relative">
+                    <i data-lucide="sparkles" class="w-5 h-5 text-brand-gold group-hover:scale-110 transition-transform duration-300"></i>
+                </div>
+                <div>
+                  <span class="font-display font-bold tracking-widest text-lg text-white block">
+                    LUMINA<span class="text-brand-gold">.</span>STUDIO
+                  </span>
+                  <span class="text-[9px] font-mono tracking-[0.25em] text-brand-gold block uppercase leading-none mt-0.5">
+                    Sua marca brilhando
+                  </span>
+                </div>
+            </a>
+
+            <!-- Desktop Navigation -->
+            <nav class="hidden lg:flex items-center gap-8">
+                <a href="#inicio" class="text-xs font-mono uppercase tracking-widest text-gray-300 hover:text-brand-gold transition-colors duration-200">Início</a>
+                <a href="#servicos" class="text-xs font-mono uppercase tracking-widest text-gray-300 hover:text-brand-gold transition-colors duration-200">Serviços</a>
+                <a href="#problema" class="text-xs font-mono uppercase tracking-widest text-gray-300 hover:text-brand-gold transition-colors duration-200">Problema</a>
+                <a href="#processo" class="text-xs font-mono uppercase tracking-widest text-gray-300 hover:text-brand-gold transition-colors duration-200">Processo</a>
+                <a href="#portfolio" class="text-xs font-mono uppercase tracking-widest text-gray-300 hover:text-brand-gold transition-colors duration-200">Portfólio</a>
+                <a href="#sobre" class="text-xs font-mono uppercase tracking-widest text-gray-300 hover:text-brand-gold transition-colors duration-200">Sobre</a>
+                <a href="#planos" class="text-xs font-mono uppercase tracking-widest text-gray-300 hover:text-brand-gold transition-colors duration-200">Planos</a>
+                <a href="#contato" class="text-xs font-mono uppercase tracking-widest text-gray-300 hover:text-brand-gold transition-colors duration-200">Contato</a>
+            </nav>
+
+            <!-- Call To Action Button -->
+            <div class="hidden lg:flex">
+                <a href="#contato" onclick="prefillContactForm('Orçamento Geral')" class="gold-gradient-bg text-brand-black px-6 py-3 font-semibold font-display text-xs tracking-wider uppercase rounded shadow-[0_4px_15px_rgba(212,175,55,0.25)] hover:shadow-[0_8px_25px_rgba(212,175,55,0.45)] transition-all duration-300 flex items-center gap-2">
+                    Solicitar Orçamento
+                    <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
+                </a>
+            </div>
+
+            <!-- Mobile Hamburger Menu Button -->
+            <button id="mobile-menu-btn" class="lg:hidden p-2 text-brand-gold border border-brand-gold/30 rounded bg-zinc-900/50" aria-label="Abrir menu">
+                <i data-lucide="menu" id="menu-icon-open" class="w-6 h-6"></i>
+                <i data-lucide="x" id="menu-icon-close" class="w-6 h-6 hidden-element"></i>
+            </button>
+        </div>
+
+        <!-- Mobile Drawer Menu -->
+        <div id="mobile-drawer" class="lg:hidden w-full hidden-element glassmorphism mt-3">
+            <div class="px-6 py-6 flex flex-col gap-4">
+                <a href="#inicio" class="mobile-nav-link text-sm font-medium tracking-widest uppercase text-gray-200 hover:text-brand-gold transition-colors py-2 border-b border-white/5">Início</a>
+                <a href="#servicos" class="mobile-nav-link text-sm font-medium tracking-widest uppercase text-gray-200 hover:text-brand-gold transition-colors py-2 border-b border-white/5">Serviços</a>
+                <a href="#problema" class="mobile-nav-link text-sm font-medium tracking-widest uppercase text-gray-200 hover:text-brand-gold transition-colors py-2 border-b border-white/5">Problema</a>
+                <a href="#processo" class="mobile-nav-link text-sm font-medium tracking-widest uppercase text-gray-200 hover:text-brand-gold transition-colors py-2 border-b border-white/5">Como Funciona</a>
+                <a href="#portfolio" class="mobile-nav-link text-sm font-medium tracking-widest uppercase text-gray-200 hover:text-brand-gold transition-colors py-2 border-b border-white/5">Portfólio</a>
+                <a href="#sobre" class="mobile-nav-link text-sm font-medium tracking-widest uppercase text-gray-200 hover:text-brand-gold transition-colors py-2 border-b border-white/5">Sobre Nós</a>
+                <a href="#planos" class="mobile-nav-link text-sm font-medium tracking-widest uppercase text-gray-200 hover:text-brand-gold transition-colors py-2 border-b border-white/5">Tabela de Preços</a>
+                <a href="#contato" class="mobile-nav-link text-sm font-medium tracking-widest uppercase text-gray-200 hover:text-brand-gold transition-colors py-2">Falar no Canal Oficial</a>
+                
+                <a href="#contato" onclick="prefillContactForm('Orçamento Geral')" class="mobile-nav-link w-full text-center mt-3 py-3 w-full bg-brand-gold text-brand-black font-semibold uppercase text-xs tracking-widest rounded">
+                    Solicitar Orçamento
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- SEÇÃO HERO -->
+    <section id="inicio" class="relative min-h-screen flex items-center justify-center pt-24 pb-16 overflow-hidden bg-[#0A0A0A]">
+        <!-- Imagem de fundo com refinamento luxuoso de gradientes e overlays -->
+        <div class="absolute inset-0 z-0">
+            <img src="/src/assets/images/hero_bg_1780518832611.png" alt="Empresária premium trabalhando em escritório moderno" class="w-full h-full object-cover opacity-25 select-none scale-103 object-center">
+            <div class="absolute inset-0 bg-gradient-to-t from-brand-black via-brand-black/85 to-[#0A0A0A]/95"></div>
+            <div class="absolute inset-0 bg-gradient-to-r from-brand-black via-transparent to-brand-black"></div>
+            
+            <!-- Esferas de iluminação dinâmica -->
+            <div class="absolute top-1/4 left-1/4 w-96 h-96 bg-brand-gold/5 rounded-full blur-[120px] pointer-events-none"></div>
+            <div class="absolute bottom-1/4 right-1/4 w-80 h-80 bg-white/5 rounded-full blur-[100px] pointer-events-none"></div>
+        </div>
+
+        <div class="max-w-7xl mx-auto px-6 w-full relative z-10 grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+            
+            <!-- Text Column -->
+            <div class="lg:col-span-7 flex flex-col justify-center text-left">
+                <div class="inline-flex items-center gap-2 px-3 py-1 bg-zinc-900 border border-brand-gold/30 rounded-full w-fit mb-6">
+                    <i data-lucide="sparkles" class="w-3.5 h-3.5 text-brand-gold"></i>
+                    <span class="text-[10px] font-mono uppercase tracking-[0.2em] text-brand-gold">
+                        Sua marca brilhando no digital
+                    </span>
+                </div>
+
+                <h1 class="font-display font-extrabold text-4xl sm:text-5xl lg:text-6xl text-white tracking-tight leading-none mb-6">
+                    Seu negócio merece uma <br class="hidden sm:inline">
+                    <span class="text-transparent bg-clip-text bg-gradient-to-r from-brand-gold via-brand-lightGold to-brand-gold">
+                        presença digital profissional.
+                    </span>
+                </h1>
+
+                <p class="text-gray-300 text-base sm:text-lg leading-relaxed max-w-2xl mb-8">
+                    Crio sites modernos, rápidos e focados no atendimento de marcas exigentes que desejam transmitir mais credibilidade, conquistar clientes de alto nível e expandir suas vendas.
+                </p>
+
+                <!-- Itens de Confiança -->
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-10">
+                    <div class="flex items-center gap-3">
+                        <i data-lucide="check-circle-2" class="w-5 h-5 text-brand-gold shrink-0"></i>
+                        <span class="text-sm text-gray-200 font-medium">Atendimento personalizado premium</span>
+                    </div>
+                    <div class="flex items-center gap-3">
+                        <i data-lucide="laptop" class="w-5 h-5 text-brand-gold shrink-0"></i>
+                        <span class="text-sm text-gray-200 font-medium">Layout responsivo exclusivo</span>
+                    </div>
+                    <div class="flex items-center gap-3">
+                        <i data-lucide="shield-check" class="w-5 h-5 text-brand-gold shrink-0"></i>
+                        <span class="text-sm text-gray-200 font-medium">Entrega profissional programada</span>
+                    </div>
+                    <div class="flex items-center gap-3">
+                        <i data-lucide="message-square" class="w-5 h-5 text-brand-gold shrink-0"></i>
+                        <span class="text-sm text-gray-200 font-medium">Suporte ativo durante o projeto</span>
+                    </div>
+                </div>
+
+                <!-- Action Buttons -->
+                <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-4">
+                    <a href="#contato" onclick="prefillContactForm('Plano Presença Digital')" class="px-8 py-4 bg-gradient-to-r from-brand-gold via-brand-lightGold to-brand-gold text-brand-black font-extrabold uppercase text-xs tracking-widest rounded shadow-[0_4px_15px_rgba(212,175,55,0.3)] hover:shadow-[0_8px_25px_rgba(212,175,55,0.55)] transition-all duration-300 hover:scale-[1.02] text-center">
+                        Solicitar Orçamento
+                    </a>
+                    <a href="#portfolio" class="px-8 py-4 border border-white/20 hover:border-brand-gold bg-white/5 hover:bg-brand-gold/5 text-white font-extrabold uppercase text-xs tracking-widest rounded transition-all duration-300 flex items-center justify-center gap-2 hover:scale-[1.02]">
+                        Ver Portfólio
+                        <i data-lucide="arrow-right" class="w-3.5 h-3.5 text-brand-gold"></i>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Desktop Phone Mockup Widget Column -->
+            <div class="lg:col-span-5 hidden lg:flex justify-end">
+                <div class="relative w-full max-w-[400px]">
+                    <!-- Top Floating item overlay -->
+                    <div class="absolute -top-6 -left-6 z-20 bg-zinc-900 border border-brand-gold/30 backdrop-blur px-5 py-3.5 rounded shadow-2xl flex items-center gap-4">
+                        <div class="p-2.5 bg-brand-gold/10 rounded border border-brand-gold/20 text-brand-gold">
+                            <i data-lucide="laptop" class="w-6 h-6"></i>
+                        </div>
+                        <div>
+                            <p class="text-[9px] font-mono uppercase tracking-wider text-gray-400">Total Responsivo</p>
+                            <p class="text-sm font-semibold text-white">Celular, Tablet & PC</p>
+                        </div>
+                    </div>
+
+                    <!-- Bottom floating item overlay -->
+                    <div class="absolute -bottom-6 -right-6 z-20 bg-zinc-900 border border-white/10 backdrop-blur px-5 py-4 rounded shadow-2xl flex items-center gap-4">
+                        <div class="p-2.5 bg-green-500/10 rounded border border-green-500/20 text-green-400">
+                            <i data-lucide="shield-check" class="w-6 h-6"></i>
+                        </div>
+                        <div>
+                            <p class="text-[9px] font-mono uppercase tracking-wider text-gray-400">Indexação Turbo</p>
+                            <p class="text-sm font-semibold text-white">Selo de Segurança SSL</p>
+                        </div>
+                    </div>
+
+                    <!-- Simulated premium design file container -->
+                    <div class="w-full aspect-[4/5] rounded overflow-hidden border border-brand-gold/20 bg-[#121212] p-[1.5px] shadow-2xl">
+                        <div class="w-full h-full rounded bg-brand-black p-6 flex flex-col justify-between overflow-hidden relative">
+                            <!-- Simulated header/menu of screen -->
+                            <div class="flex justify-between items-center border-b border-white/5 pb-4">
+                                <div class="flex gap-1.5">
+                                    <span class="w-2.5 h-2.5 rounded-full bg-red-500/80"></span>
+                                    <span class="w-2.5 h-2.5 rounded-full bg-yellow-500/80"></span>
+                                    <span class="w-2.5 h-2.5 rounded-full bg-green-500/80"></span>
+                                </div>
+                                <div class="text-[9px] font-mono text-gray-500 bg-white/5 py-0.5 px-3 rounded-full">
+                                    lumina.studio/exclusivo
+                                </div>
+                            </div>
+
+                            <!-- Showcase card center content -->
+                            <div class="my-auto py-6 space-y-4 text-left">
+                                <div class="h-1.5 w-1/3 bg-brand-gold rounded"></div>
+                                <h3 class="text-xl font-bold text-white font-display tracking-tight leading-snug">Visual de alto luxo pensado para grandes marcas nacionais.</h3>
+                                <div class="space-y-2">
+                                    <div class="h-1 bg-white/10 rounded w-full"></div>
+                                    <div class="h-1 bg-white/10 rounded w-5/6"></div>
+                                    <div class="h-1 bg-white/10 rounded w-2/3"></div>
+                                </div>
+                                <div class="pt-4 flex gap-3">
+                                    <div class="h-7 w-24 bg-brand-gold/15 border border-brand-gold/40 rounded"></div>
+                                    <div class="h-7 w-12 bg-white/5 border border-white/10 rounded"></div>
+                                </div>
+                            </div>
+
+                            <!-- Footer item indicator -->
+                            <div class="flex items-center justify-between text-[10px] font-mono text-brand-gold/80 pt-4 border-t border-white/5">
+                                <span class="flex items-center gap-1.5">
+                                    <span class="w-2 h-2 rounded-full bg-brand-gold animate-pulse"></span>
+                                    Foco em Resultados
+                                </span>
+                                <span>100% Original</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- METRICS SUBHEADER DIVIDER -->
+    <div class="bg-brand-darkGray/90 py-8 border-y border-white/5 overflow-hidden">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="flex flex-wrap justify-center md:justify-between items-center gap-6 opacity-75">
+                <span class="text-[10px] font-mono tracking-[0.3em] text-brand-gold uppercase">✓ 100% EXCLUSIVO</span>
+                <span class="text-[10px] font-mono tracking-[0.3em] text-white uppercase">✓ ESTRATÉGIA PREMIUM</span>
+                <span class="text-[10px] font-mono tracking-[0.3em] text-brand-gold uppercase">✓ SUPORTE INTEGRAL</span>
+                <span class="text-[10px] font-mono tracking-[0.3em] text-white uppercase">✓ GOOGLE OPTIMIZE</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- SEÇÃO PROBLEMA -->
+    <section id="problema" class="py-24 bg-[#0A0A0A] border-b border-brand-gold/10 relative">
+        <div class="absolute inset-0 opacity-5 pointer-events-none">
+            <div class="absolute top-0 left-0 w-full h-full bg-[radial-gradient(#D4AF37_1px,transparent_1px)] [background-size:32px_32px]"></div>
+        </div>
+
+        <div class="max-w-7xl mx-auto px-6 relative z-10 grid grid-cols-1 lg:grid-cols-12 gap-16 items-center">
+            
+            <!-- Left Info Area -->
+            <div class="lg:col-span-6 flex flex-col text-left">
+                <span class="text-brand-gold font-mono text-[11px] uppercase tracking-widest block mb-3 font-semibold">
+                    Análise Competitiva
+                </span>
+                <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-white tracking-tight leading-tight mb-6">
+                    Seu negócio está perdendo oportunidades online?
+                </h2>
+                <p class="text-gray-300 text-base leading-relaxed mb-6">
+                    Muitos clientes pesquisam uma empresa no Google antes de entrar em contato ou fechar um serviço. Se sua marca não possui um site profissional, você pode estar perdendo oportunidades para concorrentes que parecem mais preparados.
+                </p>
+                <p class="text-gray-400 text-sm leading-relaxed mb-8">
+                     Sem um site próprio de alto padrão, sua empresa transmite instabilidade ou falta de escala, o que força potenciais compradores a optarem por outras ofertas com marcas digitais mais robustas.
+                </p>
+
+                <div class="space-y-5">
+                    <div class="flex gap-4 p-4 rounded bg-[#121212] border-l-4 border-red-500/50">
+                        <i data-lucide="ban" class="w-6 h-6 text-red-500 shrink-0 mt-0.5"></i>
+                        <div>
+                            <h4 class="text-sm font-semibold text-white">Desconfiança de Clientes Qualificados</h4>
+                            <p class="text-xs text-gray-400 mt-1">Clientes de alto ticket raramente compram de marcas sem site próprio e corporativo.</p>
+                        </div>
+                    </div>
+
+                    <div class="flex gap-4 p-4 rounded bg-[#121212] border-l-4 border-brand-gold/50">
+                        <i data-lucide="trending-down" class="w-6 h-6 text-brand-gold shrink-0 mt-0.5"></i>
+                        <div>
+                            <h4 class="text-sm font-semibold text-white">Absoluta Invisibilidade nas Pesquisas</h4>
+                            <p class="text-xs text-gray-400 mt-1">Quem busca tratamentos, imobiliárias ou serviços específicos no Google nunca chega até você.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Interactive Simulated Google Search Column -->
+            <div class="lg:col-span-6 w-full">
+                <div class="bg-[#121212] border border-white/10 rounded-xl overflow-hidden shadow-2xl">
+                    <!-- Tab simulation bar -->
+                    <div class="bg-zinc-900 px-5 py-3 border-b border-white/5 flex items-center justify-between">
+                        <div class="flex gap-2">
+                            <span class="w-3 h-3 rounded-full bg-red-500/40"></span>
+                            <span class="w-3 h-3 rounded-full bg-yellow-500/40"></span>
+                            <span class="w-3 h-3 rounded-full bg-green-500/40"></span>
+                        </div>
+                        <div class="text-[10px] font-mono tracking-widest text-gray-400 uppercase">
+                            Simulador de Navegação Google
+                        </div>
+                    </div>
+
+                    <!-- Inner Google Panel content -->
+                    <div class="p-6">
+                        <div class="bg-brand-black rounded-full border border-white/10 px-5 py-3.5 flex items-center gap-3">
+                            <i data-lucide="search" class="w-4 h-4 text-brand-gold"></i>
+                            <div class="text-xs text-gray-200 font-medium font-mono min-h-[16px] flex items-center" id="search-sim-text">
+                                clínico estético de luxo sp
+                            </div>
+                        </div>
+
+                        <p class="text-[10px] text-gray-500 font-mono text-center mt-3">
+                            Demonstração real do comportamento de busca de clientes com intenção de compra imediata.
+                        </p>
+
+                        <!-- Simulated Search results list -->
+                        <div class="mt-8 space-y-4 text-left">
+                            
+                            <!-- Case 1: Concorrente bem posicionado -->
+                            <div class="bg-[#1C1C1C]/60 border border-brand-gold/20 rounded p-4">
+                                <div class="flex items-center justify-between">
+                                    <span class="text-[9px] font-mono text-green-400 uppercase tracking-widest bg-green-950/40 px-2 py-0.5 rounded border border-green-900/30">
+                                        Anúncio • Liderança
+                                    </span>
+                                    <span class="text-xs text-brand-gold">★★★★★ (4.9)</span>
+                                </div>
+                                <h3 class="text-sm font-semibold text-brand-gold mt-2">
+                                    Clínica Aura Odontologia Estética | Referência e Conforto
+                                </h3>
+                                <p class="text-[11px] text-gray-400 mt-1">
+                                    Conheça nossa clínica premium projetada para oferecer tratamentos refinados. Faça seu agendamento direto por WhatsApp com nossa equipe médica em 1 minuto.
+                                </p>
+                            </div>
+
+                            <!-- Case 2: Seu negócio invisível -->
+                            <div class="bg-[#1C1C1C]/40 border-l-4 border-red-500 border border-white/5 rounded p-4 relative pt-6">
+                                <div class="absolute top-2 right-2 bg-red-950 px-2 py-0.5 rounded border border-red-800/40">
+                                    <span class="text-[8px] font-mono text-red-300 uppercase tracking-widest font-semibold flex items-center gap-1">
+                                        <i data-lucide="alert-circle" class="w-2.5 h-2.5"></i> Perigo Comercial
+                                    </span>
+                                </div>
+
+                                <h3 class="text-sm font-bold text-gray-500 line-through">
+                                    Sua Marca Ausente
+                                </h3>
+                                <p class="text-[11px] text-red-400 font-medium italic mt-1 leading-normal">
+                                    "O site correspondente a esse negócio não foi localizado no Google."
+                                </p>
+                                <p class="text-[11px] text-gray-500 mt-1 leading-relaxed">
+                                    O cliente potencial desiste da verificação comercial, retorna e clica no primeiro resultado premium que transmite autoridade imediata.
+                                </p>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- SEÇÃO SOLUÇÃO -->
+    <section id="servicos" class="py-24 bg-brand-black relative overflow-hidden">
+        <div class="absolute right-[-10%] top-[20%] w-96 h-96 bg-brand-gold/5 rounded-full blur-[140px] pointer-events-none"></div>
+
+        <div class="max-w-7xl mx-auto px-6 relative z-10">
+            
+            <!-- Intro Title header -->
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <div class="inline-flex items-center gap-2 px-3 py-1 bg-zinc-900 border border-brand-gold/20 rounded-full mb-4">
+                    <i data-lucide="sparkles" class="w-3.5 h-3.5 text-brand-gold"></i>
+                    <span class="text-[10px] font-mono tracking-widest text-brand-gold uppercase">Tecnologia & Conversão</span>
+                </div>
+                <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-white tracking-tight leading-tight mb-4">
+                    A solução para fortalecer sua presença digital.
+                </h2>
+                <p class="text-gray-400 text-sm sm:text-base leading-relaxed">
+                    Mais do que apenas layout atraente: combinamos design elegante premium inspirado em grandes estúdios corporativos com engenharia focada única e exclusivamente em captar novos contatos.
+                </p>
+            </div>
+
+            <!-- Soluções Cards grid block -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 text-left">
+                
+                <!-- Card 1: Site Profissional -->
+                <div class="bg-brand-darkGray border border-brand-gold/15 rounded-xl p-8 relative flex flex-col justify-between group hover:border-brand-gold/50 hover:shadow-[0_10px_30px_rgba(212,175,55,0.06)] transition-all duration-300">
+                    <div>
+                        <div class="flex justify-between items-center mb-6">
+                            <span class="text-[9px] font-mono uppercase tracking-widest text-brand-gold bg-brand-gold/10 border border-brand-gold/30 px-3 py-1 rounded">
+                                Autoridade Máxima
+                            </span>
+                            <div class="p-3 bg-zinc-900 rounded border border-white/5 text-brand-gold">
+                                <i data-lucide="laptop" class="w-5 h-5"></i>
+                            </div>
+                        </div>
+
+                        <h3 class="font-display font-bold text-lg text-white mb-3">SITE PROFISSIONAL</h3>
+                        <p class="text-xs font-semibold text-gray-200 bg-white/[0.03] border-l-2 border-brand-gold p-3 rounded-r mb-4">
+                            "Apresente sua empresa com autoridade e profissionalismo."
+                        </p>
+                        <p class="text-gray-400 text-xs leading-relaxed">
+                            Páginas institucionais de alto padrão concebidas sob medida para consultórios, escritórios de arquitetura, construtoras e serviços estabelecidos de prestígio.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Card 2: Landing Page -->
+                <div class="bg-brand-darkGray border border-brand-gold/15 rounded-xl p-8 relative flex flex-col justify-between group hover:border-brand-gold/50 hover:shadow-[0_10px_30px_rgba(212,175,55,0.06)] transition-all duration-300">
+                    <div>
+                        <div class="flex justify-between items-center mb-6">
+                            <span class="text-[9px] font-mono uppercase tracking-widest text-brand-gold bg-brand-gold/10 border border-brand-gold/30 px-3 py-1 rounded">
+                                Indexação Turbo
+                            </span>
+                            <div class="p-3 bg-zinc-900 rounded border border-white/5 text-brand-gold">
+                                <i data-lucide="target" class="w-5 h-5"></i>
+                            </div>
+                        </div>
+
+                        <h3 class="font-display font-bold text-lg text-white mb-3">LANDING PAGE</h3>
+                        <p class="text-xs font-semibold text-gray-200 bg-white/[0.03] border-l-2 border-brand-gold p-3 rounded-r mb-4">
+                            "Capture contatos e aumente suas oportunidades de venda."
+                        </p>
+                        <p class="text-gray-400 text-xs leading-relaxed">
+                            Sistemas de página única (one-page) otimizados metodicamente para trafego de anúncios do Google Ads e Redes Sociais, com o único propósito de levar o usuário a clicar no seu WhatsApp corporativo.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Card 3: Design Estratégico -->
+                <div class="bg-brand-darkGray border border-brand-gold/15 rounded-xl p-8 relative flex flex-col justify-between group hover:border-brand-gold/50 hover:shadow-[0_10px_30px_rgba(212,175,55,0.06)] transition-all duration-300">
+                    <div>
+                        <div class="flex justify-between items-center mb-6">
+                            <span class="text-[9px] font-mono uppercase tracking-widest text-brand-gold bg-brand-gold/10 border border-brand-gold/30 px-3 py-1 rounded">
+                                Estratégia de Conteúdo
+                            </span>
+                            <div class="p-3 bg-zinc-900 rounded border border-white/5 text-brand-gold">
+                                <i data-lucide="sparkles" class="w-5 h-5"></i>
+                            </div>
+                        </div>
+
+                        <h3 class="font-display font-bold text-lg text-white mb-3">DESIGN ESTRATÉGICO</h3>
+                        <p class="text-xs font-semibold text-gray-200 bg-white/[0.03] border-l-2 border-brand-gold p-3 rounded-r mb-4">
+                            "Mais do que bonito: pensado para gerar resultados."
+                        </p>
+                        <p class="text-gray-400 text-xs leading-relaxed">
+                            Unimos tipografia e posicionamento premium para guiar a atenção dos usuários até a tomada de decisão, blindando seu funil de captação contra furos na retenção de leads.
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- PROCESSO DE TRABALHO -->
+    <section id="processo" class="py-24 bg-[#0A0A0A] relative overflow-hidden text-center">
+        <div class="absolute top-[10%] left-[-15%] w-[500px] h-[500px] bg-brand-gold/5 rounded-full blur-[140px] pointer-events-none"></div>
+
+        <div class="max-w-7xl mx-auto px-6">
+            
+            <div class="max-w-2xl mx-auto mb-20">
+                <div class="inline-flex items-center gap-2 px-3 py-1 bg-zinc-900 border border-brand-gold/20 rounded-full mb-4">
+                    <i data-lucide="sparkles" class="w-3.5 h-3.5 text-brand-gold"></i>
+                    <span class="text-[10px] font-mono tracking-widest text-brand-gold uppercase">Garantia de Excelência</span>
+                </div>
+                <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-white tracking-tight leading-tight mb-4">
+                    Como funciona o nosso processo
+                </h2>
+                <p class="text-gray-400 text-sm leading-relaxed">
+                    Sua jornada de digitalização do design é estruturada em 5 passos transparentes, garantindo aprovação total sem dores de cabeça ou surpresas no cronograma.
+                </p>
+            </div>
+
+            <!-- Steps timeline visual container -->
+            <div class="relative">
+                <!-- Golden horizontal line for desktop views -->
+                <div class="hidden lg:block absolute top-[44px] left-[10%] right-[10%] h-0.5 bg-gradient-to-r from-brand-gold/5 via-brand-gold/45 to-brand-gold/5 z-0"></div>
+
+                <div class="grid grid-cols-1 md:grid-cols-3 lg:grid-cols-5 gap-10 relative z-10">
+                    
+                    <!-- Passo 1 -->
+                    <div class="flex flex-col items-center group">
+                        <div class="relative mb-6">
+                            <div class="w-16 h-16 rounded-full bg-brand-darkGray border border-brand-gold/30 flex items-center justify-center relative z-10 text-brand-gold group-hover:bg-brand-gold group-hover:text-brand-black transition-all duration-300">
+                                <i data-lucide="search" class="w-6 h-6"></i>
+                            </div>
+                            <span class="absolute -top-1 -right-1 bg-brand-gold text-brand-black font-mono font-bold text-[9px] w-5 h-5 rounded-full flex items-center justify-center border-2 border-brand-black z-20">
+                                01
+                            </span>
+                        </div>
+                        <h3 class="font-display font-bold text-base text-white mb-2">Diagnóstico</h3>
+                        <p class="text-gray-400 text-xs leading-relaxed max-w-[200px]">Alinhamento inicial das suas forças de vendas e perfil de paciente ou cliente.</p>
+                    </div>
+
+                    <!-- Passo 2 -->
+                    <div class="flex flex-col items-center group">
+                        <div class="relative mb-6">
+                            <div class="w-16 h-16 rounded-full bg-brand-darkGray border border-brand-gold/30 flex items-center justify-center relative z-10 text-brand-gold group-hover:bg-brand-gold group-hover:text-brand-black transition-all duration-300">
+                                <i data-lucide="map" class="w-6 h-6"></i>
+                            </div>
+                            <span class="absolute -top-1 -right-1 bg-brand-gold text-brand-black font-mono font-bold text-[9px] w-5 h-5 rounded-full flex items-center justify-center border-2 border-brand-black z-20">
+                                02
+                            </span>
+                        </div>
+                        <h3 class="font-display font-bold text-base text-white mb-2">Planejamento</h3>
+                        <p class="text-gray-400 text-xs leading-relaxed max-w-[200px]">Desenvolvimento da arquitetura de navegação rápida e copywriting dos textos comerciais.</p>
+                    </div>
+
+                    <!-- Passo 3 -->
+                    <div class="flex flex-col items-center group">
+                        <div class="relative mb-6">
+                            <div class="w-16 h-16 rounded-full bg-brand-darkGray border border-brand-gold/30 flex items-center justify-center relative z-10 text-brand-gold group-hover:bg-brand-gold group-hover:text-brand-black transition-all duration-300">
+                                <i data-lucide="palette" class="w-6 h-6"></i>
+                            </div>
+                            <span class="absolute -top-1 -right-1 bg-brand-gold text-brand-black font-mono font-bold text-[9px] w-5 h-5 rounded-full flex items-center justify-center border-2 border-brand-black z-20">
+                                03
+                            </span>
+                        </div>
+                        <h3 class="font-display font-bold text-base text-white mb-2">Criação</h3>
+                        <p class="text-gray-400 text-xs leading-relaxed max-w-[200px]">Desenho visual premium, programação profissional limpa e otimização responsiva.</p>
+                    </div>
+
+                    <!-- Passo 4 -->
+                    <div class="flex flex-col items-center group">
+                        <div class="relative mb-6">
+                            <div class="w-16 h-16 rounded-full bg-brand-darkGray border border-brand-gold/30 flex items-center justify-center relative z-10 text-brand-gold group-hover:bg-brand-gold group-hover:text-brand-black transition-all duration-300">
+                                <i data-lucide="shield-check" class="w-6 h-6"></i>
+                            </div>
+                            <span class="absolute -top-1 -right-1 bg-brand-gold text-brand-black font-mono font-bold text-[9px] w-5 h-5 rounded-full flex items-center justify-center border-2 border-brand-black z-20">
+                                04
+                            </span>
+                        </div>
+                        <h3 class="font-display font-bold text-base text-white mb-2">Aprovação</h3>
+                        <p class="text-gray-400 text-xs leading-relaxed max-w-[200px]">Nós apresentamos todos os detalhes do seu site privado e realizamos pequenos refinamentos.</p>
+                    </div>
+
+                    <!-- Passo 5 -->
+                    <div class="flex flex-col items-center group">
+                        <div class="relative mb-6">
+                            <div class="w-16 h-16 rounded-full bg-brand-darkGray border border-brand-gold/30 flex items-center justify-center relative z-10 text-brand-gold group-hover:bg-brand-gold group-hover:text-brand-black transition-all duration-300">
+                                <i data-lucide="rocket" class="w-6 h-6"></i>
+                            </div>
+                            <span class="absolute -top-1 -right-1 bg-brand-gold text-brand-black font-mono font-bold text-[9px] w-5 h-5 rounded-full flex items-center justify-center border-2 border-brand-black z-20">
+                                05
+                            </span>
+                        </div>
+                        <h3 class="font-display font-bold text-base text-white mb-2">Publicação</h3>
+                        <p class="text-gray-400 text-xs leading-relaxed max-w-[200px]">Instalação de segurança SSL, indexação oficial no Google e entrega ao vivo.</p>
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- PLANOS E VALORES -->
+    <section id="planos" class="py-24 bg-brand-black relative text-white border-b border-brand-gold/15">
+        <div class="max-w-7xl mx-auto px-6">
+            
+            <div class="text-center max-w-2xl mx-auto mb-16">
+                <div class="inline-flex items-center gap-2 px-3 py-1 bg-zinc-900 border border-brand-gold/20 rounded-full mb-4">
+                    <i data-lucide="sparkles" class="w-3.5 h-3.5 text-brand-gold"></i>
+                    <span class="text-[10px] font-mono tracking-widest text-brand-gold uppercase">Investimento Otimizado</span>
+                </div>
+                <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-white tracking-tight leading-tight mb-4">
+                    Configurações de Investimento sob medida
+                </h2>
+                <p class="text-gray-400 text-sm">
+                    Tabelas transparentes formuladas com exclusividade para a sua fase corporativa. Selecione um plano principal ou utilize nossa calculadora dinâmica de combos logo abaixo.
+                </p>
+            </div>
+
+            <!-- Pre-engineered plan cards grid -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 items-stretch mb-20 text-left">
+                
+                <!-- Plano Essencial -->
+                <div class="bg-brand-darkGray border border-white/5 rounded-xl p-8 flex flex-col justify-between transition-all duration-300 hover:border-white/20">
+                    <div>
+                        <div class="mb-6">
+                            <span class="text-xs font-mono text-gray-400 uppercase block mb-1">Presença Rápida</span>
+                            <h3 class="font-display font-bold text-xl text-white">Plano Essencial</h3>
+                            <p class="text-xs text-gray-400 mt-2 min-h-[32px]">Excelente para novos negócios ou marcas em busca de autoridade imediata sem custos elevados.</p>
+                        </div>
+
+                        <div class="my-6 py-4 border-y border-white/5 flex items-baseline gap-1.5">
+                            <span class="text-xs text-gray-400 font-mono">Investimento</span>
+                            <span class="text-3xl font-mono font-extrabold text-brand-gold">R$ 197</span>
+                            <span class="text-[10px] text-gray-500 font-mono">pagamento único</span>
+                        </div>
+
+                        <ul class="space-y-3 mb-8 text-xs text-gray-300">
+                            <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-brand-gold shrink-0"></i> Site profissional estruturado</li>
+                            <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-brand-gold shrink-0"></i> Botão WhatsApp integrado</li>
+                            <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-brand-gold shrink-0"></i> Design totalmente responsivo</li>
+                            <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-brand-gold shrink-0"></i> Formulário premium de contato</li>
+                            <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-brand-gold shrink-0"></i> Publicação online inclusa</li>
+                        </ul>
+                    </div>
+                    <a href="#contato" onclick="prefillContactForm('Plano Essencial', 197)" class="w-full py-3.5 bg-white/5 border border-white/10 hover:bg-brand-gold hover:text-brand-black hover:border-brand-gold text-white text-center rounded text-xs font-bold font-display uppercase tracking-widest transition-all">
+                        Contratar Plano Essencial
+                    </a>
+                </div>
+
+                <!-- Plano Presença Digital (CONTRATADO MAIS/DESTACADO) -->
+                <div class="bg-gradient-to-b from-[#1C1C1C] to-brand-darkGray border-2 border-brand-gold rounded-xl p-8 flex flex-col justify-between relative shadow-[0_15px_40px_rgba(212,175,55,0.1)]">
+                    <div class="absolute -top-3.5 left-1/2 -translate-x-1/2 bg-gradient-to-r from-brand-gold to-brand-lightGold text-brand-black text-[9px] font-bold font-mono tracking-widest uppercase px-4 py-1.5 rounded-full shadow-lg flex items-center gap-1">
+                        <i data-lucide="flame" class="w-3.5 h-3.5"></i> Campeão de Opção
+                    </div>
+
+                    <div>
+                        <div class="mb-6 pt-2">
+                            <span class="text-xs font-mono text-brand-gold uppercase block mb-1">Crescimento Local</span>
+                            <h3 class="font-display font-bold text-xl text-white">Plano Presença Digital</h3>
+                            <p class="text-xs text-brand-gold mt-2 min-h-[32px]">Ideal para clínicas, consultórios médicos e comércio local se destacarem de forma líder no mapa local.</p>
+                        </div>
+
+                        <div class="my-6 py-4 border-y border-brand-gold/15 flex items-baseline gap-1.5">
+                            <span class="text-xs text-gray-400 font-mono">Investimento</span>
+                            <span class="text-3xl font-mono font-extrabold text-brand-gold">R$ 297</span>
+                            <span class="text-[10px] text-gray-500 font-mono font-bold">pagamento único</span>
+                        </div>
+
+                        <ul class="space-y-3 mb-8 text-xs text-gray-200">
+                            <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-brand-gold shrink-0"></i> Site profissional inclusivo</li>
+                            <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-brand-gold shrink-0"></i> Integração oficial WhatsApp</li>
+                            <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-brand-gold shrink-0"></i> Layout responsivo premium</li>
+                            <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-brand-gold shrink-0"></i> Cadastro Google Business Profile</li>
+                            <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-brand-gold shrink-0"></i> Integração total Google Maps</li>
+                            <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-brand-gold shrink-0"></i> Link inteligente indexado no Google</li>
+                        </ul>
+                    </div>
+                    <a href="#contato" onclick="prefillContactForm('Plano Presença Digital', 297)" class="w-full py-3.5 bg-gradient-to-r from-brand-gold to-brand-lightGold text-brand-black text-center rounded text-xs font-bold font-display uppercase tracking-widest hover:scale-[1.01] transition-all">
+                        Contratar Presença Digital
+                    </a>
+                </div>
+
+                <!-- Plano Profissional -->
+                <div class="bg-brand-darkGray border border-white/5 rounded-xl p-8 flex flex-col justify-between transition-all duration-300 hover:border-white/20">
+                    <div>
+                        <div class="mb-6">
+                            <span class="text-xs font-mono text-gray-400 uppercase block mb-1">Autoridade Estendida</span>
+                            <h3 class="font-display font-bold text-xl text-white">Plano Profissional</h3>
+                            <p class="text-xs text-gray-400 mt-2 min-h-[32px]">Excelente para empresas que exigem catálogos detalhados, múltiplas páginas, blogs e galeria rica.</p>
+                        </div>
+
+                        <div class="my-6 py-4 border-y border-white/5 flex items-baseline gap-1.5">
+                            <span class="text-xs text-gray-400 font-mono">Investimento</span>
+                            <span class="text-3xl font-mono font-extrabold text-brand-gold">R$ 497</span>
+                            <span class="text-[10px] text-gray-500 font-mono">pagamento único</span>
+                        </div>
+
+                        <ul class="space-y-3 mb-8 text-xs text-gray-300">
+                            <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-brand-gold shrink-0"></i> Arquitetura com até 5 páginas</li>
+                            <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-brand-gold shrink-0"></i> Galeria interativa dedicada</li>
+                            <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-brand-gold shrink-0"></i> Catálogo simples de exibição</li>
+                            <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-brand-gold shrink-0"></i> SEO estrutural básico para o Google</li>
+                            <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-brand-gold shrink-0"></i> Formulários e ajustes extras inclusos</li>
+                        </ul>
+                    </div>
+                    <a href="#contato" onclick="prefillContactForm('Plano Profissional', 497)" class="w-full py-3.5 bg-white/5 border border-white/10 hover:bg-brand-gold hover:text-brand-black hover:border-brand-gold text-white text-center rounded text-xs font-bold font-display uppercase tracking-widest transition-all">
+                        Contratar Plano Profissional
+                    </a>
+                </div>
+
+            </div>
+
+            <!-- PLAN CALCULATOR WIDGET (Monte seu Combo) -->
+            <div class="bg-[#141414] border border-brand-gold/25 rounded-2xl p-8 lg:p-12 text-left relative overflow-hidden shadow-2xl">
+                <div class="flex flex-col lg:flex-row gap-12 items-stretch">
+                    
+                    <!-- Left side controls -->
+                    <div class="lg:w-7/12 flex flex-col justify-between">
+                        <div>
+                            <div class="flex items-center gap-2 mb-3">
+                                <i data-lucide="calculator" class="w-5 h-5 text-brand-gold"></i>
+                                <h3 class="font-display font-bold text-xl text-white uppercase tracking-wider">Configure o Setup do Seu Site</h3>
+                            </div>
+                            <p class="text-xs text-gray-400 mb-8 leading-relaxed">
+                                Escolha o seu plano base inicial no painel abaixo e marque todos os opcionais de copywriting ou indexação comercial que você desejar automatizar para acelerar seus contatos!
+                            </p>
+
+                            <!-- Base Plan selecting rows -->
+                            <p class="text-[10px] font-mono uppercase tracking-wider text-gray-400 block mb-3.5">1. Escolha a sua Base Comercial</p>
+                            <div class="grid grid-cols-3 gap-3 mb-8">
+                                <button onclick="selectCalBasePlan('essencial', 197, 5)" id="cal-base-essencial" class="p-3 text-left border rounded transition-all duration-200 bg-brand-black/40 border-white/5 text-gray-300">
+                                    <p class="text-[8px] font-mono uppercase text-gray-400">Plano</p>
+                                    <p class="text-xs font-bold mt-1">Essencial</p>
+                                    <p class="text-xs font-mono text-brand-gold mt-1">R$ 197</p>
+                                </button>
+                                <button onclick="selectCalBasePlan('presenca_digital', 297, 7)" id="cal-base-presenca_digital" class="p-3 text-left border rounded transition-all duration-200 bg-brand-gold/10 border-brand-gold text-brand-gold">
+                                    <p class="text-[8px] font-mono uppercase text-gray-400">Plano</p>
+                                    <p class="text-xs font-bold mt-1">Presença</p>
+                                    <p class="text-xs font-mono text-brand-gold mt-1">R$ 297</p>
+                                </button>
+                                <button onclick="selectCalBasePlan('profissional', 497, 12)" id="cal-base-profissional" class="p-3 text-left border rounded transition-all duration-200 bg-brand-black/40 border-white/5 text-gray-300">
+                                    <p class="text-[8px] font-mono uppercase text-gray-400">Plano</p>
+                                    <p class="text-xs font-bold mt-1">Profissional</p>
+                                    <p class="text-xs font-mono text-brand-gold mt-1">R$ 497</p>
+                                </button>
+                            </div>
+
+                            <!-- Opcionais list rows -->
+                            <p class="text-[10px] font-mono uppercase tracking-wider text-gray-400 block mb-3.5">2. Selecione opcionais extras estratégicos</p>
+                            <div class="space-y-3">
+                                
+                                <div onclick="toggleCalAddon('seo_avancado', 150, 5)" id="cal-addon-card-seo_avancado" class="flex items-center justify-between p-3.5 border border-white/5 rounded bg-brand-black/40 hover:border-brand-gold/40 cursor-pointer transition-all">
+                                    <div class="flex items-center gap-3">
+                                        <div id="cal-addon-check-seo_avancado" class="w-5 h-5 rounded border border-white/20 flex items-center justify-center text-transparent bg-transparent transition-colors">
+                                            <i data-lucide="check" class="w-3.5 h-3.5 stroke-[3px]"></i>
+                                        </div>
+                                        <div>
+                                            <p class="text-xs font-bold text-white">SEO Avançado (Indexação Turbinada)</p>
+                                            <p class="text-[10px] text-gray-400 mt-0.5">Preparação para subir de posição e ranquear palavras chaves no seu bairro do Google Maps.</p>
+                                        </div>
+                                    </div>
+                                    <div class="text-right shrink-0">
+                                        <p class="text-xs font-mono font-bold text-brand-gold">+ R$ 150</p>
+                                        <p class="text-[9px] text-gray-500 font-mono">+5 dias úteis</p>
+                                    </div>
+                                </div>
+
+                                <div onclick="toggleCalAddon('copywriting', 180, 3)" id="cal-addon-card-copywriting" class="flex items-center justify-between p-3.5 border border-white/5 rounded bg-brand-black/40 hover:border-brand-gold/40 cursor-pointer transition-all">
+                                    <div class="flex items-center gap-3">
+                                        <div id="cal-addon-check-copywriting" class="w-5 h-5 rounded border border-white/20 flex items-center justify-center text-transparent bg-transparent transition-colors">
+                                            <i data-lucide="check" class="w-3.5 h-3.5 stroke-[3px]"></i>
+                                        </div>
+                                        <div>
+                                            <p class="text-xs font-bold text-white">Copywriting & Textos Altamente Persuasivo</p>
+                                            <p class="text-[10px] text-gray-400 mt-0.5">Nossa redatora especializada escreve todos os títulos com gatilhos de vendas validados.</p>
+                                        </div>
+                                    </div>
+                                    <div class="text-right shrink-0">
+                                        <p class="text-xs font-mono font-bold text-brand-gold">+ R$ 180</p>
+                                        <p class="text-[9px] text-gray-500 font-mono">+3 dias úteis</p>
+                                    </div>
+                                </div>
+
+                                <div onclick="toggleCalAddon('crm_whatsapp', 99, 1)" id="cal-addon-card-crm_whatsapp" class="flex items-center justify-between p-3.5 border border-white/5 rounded bg-brand-black/40 hover:border-brand-gold/40 cursor-pointer transition-all">
+                                    <div class="flex items-center gap-3">
+                                        <div id="cal-addon-check-crm_whatsapp" class="w-5 h-5 rounded border border-white/20 flex items-center justify-center text-transparent bg-transparent transition-colors">
+                                            <i data-lucide="check" class="w-3.5 h-3.5 stroke-[3px]"></i>
+                                        </div>
+                                        <div>
+                                            <p class="text-xs font-bold text-white">Integração com Suas Planilhas ou CRM</p>
+                                            <p class="text-[10px] text-gray-400 mt-0.5">Sincroniza todos os leads que enviarem contatos de forma automatizada em sua base interna.</p>
+                                        </div>
+                                    </div>
+                                    <div class="text-right shrink-0">
+                                        <p class="text-xs font-mono font-bold text-brand-gold">+ R$ 99</p>
+                                        <p class="text-[9px] text-gray-500 font-mono">+1 dia útil</p>
+                                    </div>
+                                </div>
+
+                            </div>
+
+                        </div>
+                    </div>
+
+                    <!-- Right side estimated display totals card -->
+                    <div class="lg:w-5/12 bg-zinc-950/70 border border-white/5 rounded-xl p-8 flex flex-col justify-between relative overflow-hidden">
+                        <div class="absolute inset-0 bg-gradient-to-br from-brand-gold/5 via-transparent to-transparent pointer-events-none"></div>
+
+                        <div>
+                            <span class="text-[9px] font-mono text-brand-gold uppercase bg-brand-gold/10 border border-brand-gold/20 px-3 py-1 rounded inline-block mb-6">
+                                Resumo do Projeto
+                            </span>
+
+                            <div class="space-y-4">
+                                <div class="flex justify-between items-center text-xs">
+                                    <span class="text-gray-400 font-mono">Setup do Plano Base:</span>
+                                    <span class="font-bold text-white uppercase text-right" id="vis-base-name">Plano Presença Digital</span>
+                                </div>
+                                <div class="flex justify-between items-center text-xs">
+                                    <span class="text-gray-400 font-mono">Adicionais Extras:</span>
+                                    <span class="font-bold text-brand-gold font-mono text-right" id="vis-addons-count">0 selecionados</span>
+                                </div>
+                                <div class="flex justify-between items-center text-xs pb-4 border-b border-white/5">
+                                    <span class="text-gray-400 font-mono">Prazo Estimado de Liberação:</span>
+                                    <span class="font-bold text-green-400 font-mono text-right" id="vis-addons-time">~ 7 dias úteis</span>
+                                </div>
+                            </div>
+
+                            <div class="bg-brand-darkGray border border-white/5 p-3 rounded mt-6 flex items-start gap-2.5">
+                                <i data-lucide="info" class="w-4 h-4 text-brand-gold shrink-0 mt-0.5"></i>
+                                <p class="text-[10px] text-gray-400 leading-normal">
+                                    O estimador de valores acima do estúdio calcula com base nas filas de designers dedicados ativos nesta quinzena comercial.
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="mt-8 pt-6 border-t border-white/5">
+                            <p class="text-[9px] uppercase tracking-wider font-mono text-gray-500">Valor Proposto com Desconto</p>
+                            <div class="flex items-baseline gap-1 mt-1">
+                                <span class="text-xs font-semibold text-gray-200 font-mono">R$</span>
+                                <span class="text-4xl lg:text-5xl font-mono font-extrabold text-brand-gold tracking-tight" id="vis-calc-price">297</span>
+                                <span class="text-[10px] text-gray-500 font-mono uppercase tracking-widest pl-1">único</span>
+                            </div>
+
+                            <button onclick="submitCalculatorResultToForm()" class="w-full mt-6 py-4 bg-gradient-to-r from-brand-gold to-brand-lightGold text-brand-black text-xs font-extrabold font-display uppercase tracking-widest rounded flex items-center justify-center gap-2">
+                                Solicitar Esse Setup Criado
+                                <i data-lucide="send" class="w-4 h-4"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- PORTFÓLIO -->
+    <section id="portfolio" class="py-24 bg-[#0A0A0A] relative text-white border-b border-brand-gold/15">
+        <div class="max-w-7xl mx-auto px-6">
+            
+            <div class="text-center max-w-2xl mx-auto mb-16">
+                <div class="inline-flex items-center gap-2 px-3 py-1 bg-zinc-900 border border-brand-gold/20 rounded-full mb-4">
+                    <i data-lucide="sparkles" class="w-3.5 h-3.5 text-brand-gold"></i>
+                    <span class="text-[10px] font-mono tracking-widest text-brand-gold uppercase">Estética Premium</span>
+                </div>
+                <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-white tracking-tight leading-tight mb-4">
+                    Projetos Desenvolvidos
+                </h2>
+                <p class="text-gray-400 text-sm">
+                    Confira os layouts funcionais modernos criados pela Lumina Studio. Alinhando design luxuoso com gatilhos pensados de ponta a ponta na geração de leads.
+                </p>
+            </div>
+
+            <!-- Portfolio category filter tags -->
+            <div class="flex flex-wrap justify-center items-center gap-2.5 mb-12">
+                <button onclick="filterPortfolio('todos')" id="filter-btn-todos" class="filter-tab-btn px-5 py-2 rounded font-mono text-xs uppercase tracking-wider transition-all border bg-brand-gold text-brand-black border-brand-gold font-semibold">Todos</button>
+                <button onclick="filterPortfolio('imobiliaria')" id="filter-btn-imobiliaria" class="filter-tab-btn px-5 py-2 rounded font-mono text-xs uppercase tracking-wider transition-all border bg-zinc-900 text-gray-400 border-white/5 hover:text-white hover:border-brand-gold/40">Imobiliária</button>
+                <button onclick="filterPortfolio('clinica')" id="filter-btn-clinica" class="filter-tab-btn px-5 py-2 rounded font-mono text-xs uppercase tracking-wider transition-all border bg-zinc-900 text-gray-400 border-white/5 hover:text-white hover:border-brand-gold/40">Clínica</button>
+                <button onclick="filterPortfolio('restaurante')" id="filter-btn-restaurante" class="filter-tab-btn px-5 py-2 rounded font-mono text-xs uppercase tracking-wider transition-all border bg-zinc-900 text-gray-400 border-white/5 hover:text-white hover:border-brand-gold/40">Restaurante</button>
+                <button onclick="filterPortfolio('comercio')" id="filter-btn-comercio" class="filter-tab-btn px-5 py-2 rounded font-mono text-xs uppercase tracking-wider transition-all border bg-zinc-900 text-gray-400 border-white/5 hover:text-white hover:border-brand-gold/40">Comércio</button>
+            </div>
+
+            <!-- Portfolio Grid Items (4 items based on beautiful generated mock images) -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                
+                <!-- Imobiliaria Case -->
+                <div class="portfolio-item-card bg-brand-darkGray border border-white/5 rounded-xl overflow-hidden flex flex-col justify-between group hover:border-brand-gold/40 hover:shadow-2xl transition-all duration-300" data-category="imobiliaria">
+                    <div class="relative aspect-[4/3] overflow-hidden bg-brand-black">
+                        <img src="/src/assets/images/portfolio_imobiliaria_1780518858524.png" alt="Prestigiosa Imobiliária de Luxo" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
+                        <span class="absolute bottom-3 left-3 bg-brand-black/85 backdrop-blur border border-white/10 px-2.5 py-0.5 rounded text-[8px] uppercase tracking-widest font-mono text-brand-gold">Imobiliária</span>
+                    </div>
+                    <div class="p-6 text-left flex-1 flex flex-col justify-between">
+                        <div>
+                            <h3 class="font-display font-bold text-base text-white group-hover:text-brand-gold transition-colors">Mansões do Alto</h3>
+                            <p class="text-gray-400 text-xs mt-1.5 leading-relaxed leading-normal">Apresentação imersiva de portfólio mobiliário, formulários de contato integrados para corretores VIP.</p>
+                        </div>
+                        <a href="#contato" onclick="prefillContactForm('Site de Imobiliária de Alto Padrão')" class="mt-4 w-full py-2 bg-white/5 hover:bg-brand-gold hover:text-brand-black transition-all border border-white/10 hover:border-brand-gold rounded text-[10px] font-bold uppercase tracking-widest text-white flex items-center justify-center gap-2">
+                             Ver Projeto <i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Clinica Case -->
+                <div class="portfolio-item-card bg-brand-darkGray border border-white/5 rounded-xl overflow-hidden flex flex-col justify-between group hover:border-brand-gold/40 hover:shadow-2xl transition-all duration-300" data-category="clinica">
+                    <div class="relative aspect-[4/3] overflow-hidden bg-brand-black">
+                        <img src="/src/assets/images/portfolio_clinica_1780518868379.png" alt="Aura Odontologia Premium" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
+                        <span class="absolute bottom-3 left-3 bg-brand-black/85 backdrop-blur border border-white/10 px-2.5 py-0.5 rounded text-[8px] uppercase tracking-widest font-mono text-brand-gold">Clínica</span>
+                    </div>
+                    <div class="p-6 text-left flex-1 flex flex-col justify-between">
+                        <div>
+                            <h3 class="font-display font-bold text-base text-white group-hover:text-brand-gold transition-colors">Aura Odontologia</h3>
+                            <p class="text-gray-400 text-xs mt-1.5 leading-relaxed leading-normal">Layout clean direcionado para agendamentos online e apresentação de corpo clínico especializado.</p>
+                        </div>
+                        <a href="#contato" onclick="prefillContactForm('Site de Clínica de Luxo')" class="mt-4 w-full py-2 bg-white/5 hover:bg-brand-gold hover:text-brand-black transition-all border border-white/10 hover:border-brand-gold rounded text-[10px] font-bold uppercase tracking-widest text-white flex items-center justify-center gap-2">
+                             Ver Projeto <i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Restaurante Case -->
+                <div class="portfolio-item-card bg-brand-darkGray border border-white/5 rounded-xl overflow-hidden flex flex-col justify-between group hover:border-brand-gold/40 hover:shadow-2xl transition-all duration-300" data-category="restaurante">
+                    <div class="relative aspect-[4/3] overflow-hidden bg-brand-black">
+                        <img src="/src/assets/images/portfolio_restaurante_1780518882814.png" alt="Nouveau Fine Dining" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
+                        <span class="absolute bottom-3 left-3 bg-brand-black/85 backdrop-blur border border-white/10 px-2.5 py-0.5 rounded text-[8px] uppercase tracking-widest font-mono text-brand-gold">Restaurante</span>
+                    </div>
+                    <div class="p-6 text-left flex-1 flex flex-col justify-between">
+                        <div>
+                            <h3 class="font-display font-bold text-base text-white group-hover:text-brand-gold transition-colors">Nouveau Gastronomy</h3>
+                            <p class="text-gray-400 text-xs mt-1.5 leading-relaxed leading-normal">Cardápio interativo e dinâmico, adaptado inteiramente para smartphones, reservas integradas de mesas.</p>
+                        </div>
+                        <a href="#contato" onclick="prefillContactForm('Site para Gastronomia e Gastropubs')" class="mt-4 w-full py-2 bg-white/5 hover:bg-brand-gold hover:text-brand-black transition-all border border-white/10 hover:border-brand-gold rounded text-[10px] font-bold uppercase tracking-widest text-white flex items-center justify-center gap-2">
+                             Ver Projeto <i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Comercio Case -->
+                <div class="portfolio-item-card bg-brand-darkGray border border-white/5 rounded-xl overflow-hidden flex flex-col justify-between group hover:border-brand-gold/40 hover:shadow-2xl transition-all duration-300" data-category="comercio">
+                    <div class="relative aspect-[4/3] overflow-hidden bg-brand-black">
+                        <img src="/src/assets/images/portfolio_comercio_1780518895227.png" alt="L\'Etoile Ateliê Joias" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
+                        <span class="absolute bottom-3 left-3 bg-brand-black/85 backdrop-blur border border-white/10 px-2.5 py-0.5 rounded text-[8px] uppercase tracking-widest font-mono text-brand-gold">Comércio</span>
+                    </div>
+                    <div class="p-6 text-left flex-1 flex flex-col justify-between">
+                        <div>
+                            <h3 class="font-display font-bold text-base text-white group-hover:text-brand-gold transition-colors">L'Étoile Joias</h3>
+                            <p class="text-gray-400 text-xs mt-1.5 leading-relaxed leading-normal">Catálogo premium de coleções de joalharia, com gatilhos de escassez e link de venda pessoal integrado.</p>
+                        </div>
+                        <a href="#contato" onclick="prefillContactForm('Catalogo ou E-commerce de Luxo')" class="mt-4 w-full py-2 bg-white/5 hover:bg-brand-gold hover:text-brand-black transition-all border border-white/10 hover:border-brand-gold rounded text-[10px] font-bold uppercase tracking-widest text-white flex items-center justify-center gap-2">
+                             Ver Projeto <i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i>
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- DEPOIMENTOS -->
+    <section class="py-24 bg-brand-black relative overflow-hidden text-white border-b border-brand-gold/15">
+        <div class="max-w-7xl mx-auto px-6">
+            
+            <div class="text-center max-w-2xl mx-auto mb-16">
+                <div class="inline-flex items-center gap-2 px-3 py-1 bg-zinc-900 border border-brand-gold/20 rounded-full mb-4">
+                    <i data-lucide="sparkles" class="w-3.5 h-3.5 text-brand-gold"></i>
+                    <span class="text-[10px] font-mono tracking-widest text-brand-gold uppercase">Provas Reais</span>
+                </div>
+                <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-white tracking-tight leading-tight mb-4">
+                    O que nossos clientes dizem
+                </h2>
+                <p class="text-gray-400 text-sm">
+                    Empresários e líderes que confiaram na Lumina Studio para fortalecer seu branding digital e viram suas taxas de consultas e leads dispararem.
+                </p>
+            </div>
+
+            <!-- Testimonials Grid Layout -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 text-left">
+                
+                <!-- Depoimento 1 -->
+                <div class="bg-brand-darkGray border border-white/5 rounded-xl p-8 relative flex flex-col justify-between hover:border-brand-gold/25 transition-all">
+                    <div>
+                        <div class="flex gap-1 mb-6 text-brand-gold">
+                            <i data-lucide="star" class="w-4 h-4 fill-brand-gold"></i>
+                            <i data-lucide="star" class="w-4 h-4 fill-brand-gold"></i>
+                            <i data-lucide="star" class="w-4 h-4 fill-brand-gold"></i>
+                            <i data-lucide="star" class="w-4 h-4 fill-brand-gold"></i>
+                            <i data-lucide="star" class="w-4 h-4 fill-brand-gold"></i>
+                        </div>
+                        <p class="text-gray-300 text-xs sm:text-sm leading-relaxed mb-8 italic">
+                            "O site desenvolvido pela Lumina Studio elevou completamente o nível do nosso atendimento de estética. Em menos de 20 dias após a publicação, o número de pacientes qualificados triplicou. O design dourado realmente comunica a nossa excelência médica."
+                        </p>
+                    </div>
+                    <!-- Author info footer -->
+                    <div class="flex items-center gap-4 pt-6 border-t border-white/5">
+                        <div class="w-11 h-11 rounded-full overflow-hidden border border-brand-gold/35">
+                            <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&q=80&w=200&h=200" alt="Helena Vasconcelos" class="w-full h-full object-cover">
+                        </div>
+                        <div>
+                            <h4 class="font-display font-bold text-xs text-white uppercase tracking-wider">Helena Vasconcelos</h4>
+                            <p class="text-[10px] text-gray-400 mt-0.5">Diretora de Relacionamento @ Aura Estética</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Depoimento 2 -->
+                <div class="bg-brand-darkGray border border-white/5 rounded-xl p-8 relative flex flex-col justify-between hover:border-brand-gold/25 transition-all">
+                    <div>
+                        <div class="flex gap-1 mb-6 text-brand-gold">
+                            <i data-lucide="star" class="w-4 h-4 fill-brand-gold"></i>
+                            <i data-lucide="star" class="w-4 h-4 fill-brand-gold"></i>
+                            <i data-lucide="star" class="w-4 h-4 fill-brand-gold"></i>
+                            <i data-lucide="star" class="w-4 h-4 fill-brand-gold"></i>
+                            <i data-lucide="star" class="w-4 h-4 fill-brand-gold"></i>
+                        </div>
+                        <p class="text-gray-300 text-xs sm:text-sm leading-relaxed mb-8 italic">
+                            "Precisávamos de uma solução refinada de marketing digital para promover nossas coberturas e a Lumina superou todas as expectativas visuais. A landing page roda perfeitamente em smartphones, abrindo de forma imediata e captando leads de investidores qualificados."
+                        </p>
+                    </div>
+                    <!-- Author info footer -->
+                    <div class="flex items-center gap-4 pt-6 border-t border-white/5">
+                        <div class="w-11 h-11 rounded-full overflow-hidden border border-brand-gold/35">
+                            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&q=80&w=200&h=200" alt="Marcus Bellini" class="w-full h-full object-cover">
+                        </div>
+                        <div>
+                            <h4 class="font-display font-bold text-xs text-white uppercase tracking-wider">Marcus Bellini</h4>
+                            <p class="text-[10px] text-gray-400 mt-0.5">CEO & Fundador @ Bellini Imóveis Luxo</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Depoimento 3 -->
+                <div class="bg-brand-darkGray border border-white/5 rounded-xl p-8 relative flex flex-col justify-between hover:border-brand-gold/25 transition-all">
+                    <div>
+                        <div class="flex gap-1 mb-6 text-brand-gold">
+                            <i data-lucide="star" class="w-4 h-4 fill-brand-gold"></i>
+                            <i data-lucide="star" class="w-4 h-4 fill-brand-gold"></i>
+                            <i data-lucide="star" class="w-4 h-4 fill-brand-gold"></i>
+                            <i data-lucide="star" class="w-4 h-4 fill-brand-gold"></i>
+                            <i data-lucide="star" class="w-4 h-4 fill-brand-gold"></i>
+                        </div>
+                        <p class="text-gray-300 text-xs sm:text-sm leading-relaxed mb-8 italic">
+                            "Absolutamente maravilhoso. Cada detalhe da nossa proposta de menu foi traduzido em sofisticação artística digital. Os clientes rotineiramente mencionam a rapidez com que efetuam reservas pelo site da nossa matriz gastronomia. Recomendo muito!"
+                        </p>
+                    </div>
+                    <!-- Author info footer -->
+                    <div class="flex items-center gap-4 pt-6 border-t border-white/5">
+                        <div class="w-11 h-11 rounded-full overflow-hidden border border-brand-gold/35">
+                            <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&q=80&w=200&h=200" alt="Sofia Alencar" class="w-full h-full object-cover">
+                        </div>
+                        <div>
+                            <h4 class="font-display font-bold text-xs text-white uppercase tracking-wider">Sofia Alencar</h4>
+                            <p class="text-[10px] text-gray-400 mt-0.5">Chefe Executiva @ Nouveau Gastronomy</p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- SOBRE NÓS -->
+    <section id="sobre" class="py-24 bg-[#0A0A0A] relative text-white border-b border-brand-gold/15">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-16 items-center">
+                
+                <!-- Founder image showcase frame (Left Column) -->
+                <div class="lg:col-span-5 flex justify-center order-2 lg:order-1">
+                    <div class="relative">
+                        <!-- Golden borders -->
+                        <div class="absolute -inset-4 border border-brand-gold/20 rounded-xl pointer-events-none"></div>
+                        <div class="absolute bottom-[-16px] right-[-16px] w-24 h-24 border-r-2 border-b-2 border-brand-gold pointer-events-none rounded-br"></div>
+                        <div class="absolute top-[-16px] left-[-16px] w-24 h-24 border-l-2 border-t-2 border-brand-gold pointer-events-none rounded-tl"></div>
+
+                        <!-- Image inside -->
+                        <div class="w-full max-w-[340px] aspect-square rounded-xl overflow-hidden border border-brand-gold/35 shadow-2xl relative z-10 bg-brand-darkGray">
+                            <img src="/src/assets/images/founder_1780518846087.png" alt="Sofia Alencar - Fundadora da Lumina Studio" class="w-full h-full object-cover">
+                            
+                            <!-- Overlaid details micro capsule -->
+                            <div class="absolute bottom-4 left-4 right-4 bg-brand-black/90 border border-white/10 p-3.5 rounded shadow-xl flex items-center justify-between">
+                                <div>
+                                    <h4 class="text-xs font-bold text-white uppercase">Fundadora Lumina</h4>
+                                    <p class="text-[9px] text-brand-gold font-mono mt-0.5">Compromisso com o seu design</p>
+                                </div>
+                                <i data-lucide="shield-check" class="w-5 h-5 text-brand-gold"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Text & Beliefs Column (Right) -->
+                <div class="lg:col-span-7 flex flex-col text-left order-1 lg:order-2">
+                    <div class="inline-flex items-center gap-2 px-3 py-1 bg-zinc-900 border border-brand-gold/20 rounded-full mb-6 w-fit">
+                        <i data-lucide="sparkles" class="w-3.5 h-3.5 text-brand-gold"></i>
+                        <span class="text-[10px] font-mono tracking-widest text-brand-gold uppercase">Quem está por trás</span>
+                    </div>
+
+                    <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-white tracking-tight leading-tight mb-6">
+                        Quem está por trás da Lumina Studio
+                    </h2>
+
+                    <p class="text-gray-300 text-sm leading-relaxed mb-6">
+                        A Lumina Studio nasceu para ajudar de forma objetiva empresas paulistas e nacionais a conquistarem uma presença digital altamente profissional através de sites modernos, robustos e pensados prioritariamente para transmitir solidez comercial.
+                    </p>
+
+                    <p class="text-gray-400 text-xs leading-relaxed mb-8 pb-6 border-b border-white/5">
+                        Abominamos templates prontos ultrapassados e amadores que jogam fora orçamentos de publicidade. Cada código escrito é planejado pixel a pixel ao lado de metodologias de neuromarketing e velocidade de resposta mobile certificada pela Google.
+                    </p>
+
+                    <!-- Believes checklist -->
+                    <div class="space-y-4 text-xs text-gray-300">
+                        <div class="flex items-center gap-3">
+                            <span class="w-2.5 h-2.5 rounded-full bg-brand-gold shrink-0"></span>
+                            <span>Código programado de alta velocidade (Light Speed Google)</span>
+                        </div>
+                        <div class="flex items-center gap-3">
+                            <span class="w-2.5 h-2.5 rounded-full bg-white shrink-0"></span>
+                            <span>Textos e copy persuasivo em conformidade de vendas premium</span>
+                        </div>
+                        <div class="flex items-center gap-3">
+                            <span class="w-2.5 h-2.5 rounded-full bg-brand-gold shrink-0"></span>
+                            <span>Atendimento contínuo pós-projeto sem burocracias ou filas</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- GARANTIA -->
+    <section class="py-24 bg-brand-black relative text-white border-b border-brand-gold/15 text-center overflow-hidden">
+        <div class="absolute right-[20%] top-[-10%] w-[400px] h-[400px] bg-brand-gold/5 rounded-full blur-[120px] pointer-events-none"></div>
+
+        <div class="max-w-4xl mx-auto px-6">
+            <div class="bg-brand-darkGray border-2 border-brand-gold/30 rounded-2xl p-8 sm:p-12 relative overflow-hidden shadow-2xl">
+                <!-- Golden glow circle inside -->
+                <div class="absolute inset-0 bg-gradient-to-tr from-brand-gold/5 via-transparent to-transparent opacity-55 pointer-events-none"></div>
+                
+                <div class="w-16 h-16 rounded-full bg-brand-gold/10 border border-brand-gold/30 flex items-center justify-center mx-auto mb-6 text-brand-gold">
+                    <i data-lucide="shield-check" class="w-8 h-8"></i>
+                </div>
+
+                <span class="text-[10px] font-mono uppercase tracking-[0.2em] text-brand-gold block mb-2 font-bold">
+                    Suporte e Tranquilidade Garantidos
+                </span>
+
+                <h2 class="font-display font-extrabold text-2xl sm:text-3xl text-white tracking-tight leading-snug mb-6 max-w-xl mx-auto">
+                    Atendimento próximo do início ao fim
+                </h2>
+
+                <p class="text-gray-300 text-xs sm:text-sm leading-relaxed max-w-2xl mx-auto mb-8">
+                    Você não ficará sem suporte após a entrega. Cada projeto e site finalizado recebe acompanhamento estratégico exclusivo de 30 dias para garantir o perfeito funcionamento de cada gatilho e garantir que você domine as atualizações sem qualquer estresse comercial.
+                </p>
+
+                <div class="grid grid-cols-1 sm:grid-cols-3 gap-6 text-left max-w-lg mx-auto">
+                    <div class="p-4 bg-brand-black/50 border border-white/5 rounded">
+                        <h4 class="text-xs font-bold text-white mb-1">Aulas em Vídeo</h4>
+                        <p class="text-[10px] text-gray-400">Dicas rápidas gravadas para atualização de textos.</p>
+                    </div>
+                    <div class="p-4 bg-brand-black/50 border border-white/5 rounded">
+                        <h4 class="text-xs font-bold text-white mb-1">Criptografia SSL</h4>
+                        <p class="text-[10px] text-gray-400">Instalamos de presente segurança militar de contatos.</p>
+                    </div>
+                    <div class="p-4 bg-brand-black/50 border border-white/5 rounded">
+                        <h4 class="text-xs font-bold text-white mb-1">Canal Direto</h4>
+                        <p class="text-[10px] text-gray-400">WhatsApp pessoal corporativo sem filas de chamados.</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- SEÇÃO CONTATO -->
+    <section id="contato" class="py-24 bg-[#0A0A0A] relative text-white">
+        <div class="absolute bottom-[-10%] top-[40%] left-[20%] w-96 h-96 bg-brand-gold/5 rounded-full blur-[130px] pointer-events-none"></div>
+
+        <div class="max-w-7xl mx-auto px-6">
+            
+            <!-- CTA FINAL (Seu negócio merece) -->
+            <div class="bg-gradient-to-r from-brand-darkGray via-[#1D1A10] to-brand-darkGray border-y border-brand-gold/30 py-16 px-8 sm:px-16 text-center rounded-2xl mb-24 relative overflow-hidden shadow-2xl">
+                <div class="absolute inset-0 bg-gradient-to-tr from-brand-gold/5 via-transparent to-transparent opacity-45"></div>
+                
+                <span class="text-[10px] font-mono uppercase tracking-[0.2em] text-brand-gold block mb-3 font-semibold">Decisão de Crescimento</span>
+                <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-white tracking-tight leading-tight max-w-3xl mx-auto mb-4">
+                    Seu próximo cliente pode estar procurando sua empresa agora.
+                </h2>
+                <p class="text-gray-300 text-sm sm:text-base leading-relaxed max-w-2xl mx-auto mb-8">
+                    Quando ele encontrar sua marca no celular ou computador, ele verá profissionalismo e autoridade comercial ou encontrará uma oportunidade perdida?
+                </p>
+                <a href="#leads-capture-form" class="px-8 py-4 bg-gradient-to-r from-brand-gold via-brand-lightGold to-brand-gold text-brand-black font-extrabold text-xs tracking-widest uppercase rounded shadow-[0_4px_15px_rgba(212,175,55,0.3)] hover:shadow-[0_8px_25px_rgba(212,175,55,0.55)] transition-all duration-300 inline-block">
+                    Começar Meu Orçamento Gratuito
+                </a>
+            </div>
+
+            <!-- FORMULARIO DE CONTATO E INFORMAÇOES -->
+            <div id="leads-capture-form" class="grid grid-cols-1 lg:grid-cols-12 gap-16 text-left">
+                
+                <!-- Info Column (Left) -->
+                <div class="lg:col-span-5 flex flex-col justify-between">
+                    <div>
+                        <div class="inline-flex items-center gap-2 px-3 py-1 bg-zinc-900 border border-brand-gold/20 rounded-full mb-6 w-fit">
+                            <i data-lucide="sparkles" class="w-3.5 h-3.5 text-brand-gold"></i>
+                            <span class="text-[10px] font-mono tracking-widest text-brand-gold uppercase">Comunicação Direta</span>
+                        </div>
+
+                        <h2 class="font-display font-extrabold text-3xl text-white tracking-tight leading-tight mb-6">
+                            Vamos colocar a sua presença digital em destaque absoluto.
+                        </h2>
+                        <p class="text-gray-400 text-xs sm:text-sm leading-relaxed mb-10">
+                            Preencha os campos ao lado com as informações da sua marca. Eu respondo as solicitações prioritariamente no mesmo dia comercial com um diagnóstico completo gratuito de posicionamento estratégico aplicável na nossa primeira chamada.
+                        </p>
+
+                        <div class="space-y-6">
+                            <div class="flex items-center gap-4">
+                                <span class="w-10 h-10 border border-brand-gold/30 bg-zinc-900 flex items-center justify-center text-brand-gold rounded font-bold shrink-0">
+                                    <i data-lucide="mail" class="w-4 h-4"></i>
+                                </span>
+                                <div>
+                                    <p class="text-[8px] font-mono uppercase text-gray-500">E-mail Comercial</p>
+                                    <p class="text-xs font-bold text-white">contato@luminastudio.com.br</p>
+                                </div>
+                            </div>
+                            <div class="flex items-center gap-4">
+                                <span class="w-10 h-10 border border-brand-gold/30 bg-zinc-900 flex items-center justify-center text-brand-gold rounded font-bold shrink-0">
+                                    <i data-lucide="phone" class="w-4 h-4"></i>
+                                </span>
+                                <div>
+                                    <p class="text-[8px] font-mono uppercase text-gray-500">WhatsApp Oficial</p>
+                                    <p class="text-xs font-bold text-white">+55 (11) 99876-5432</p>
+                                </div>
+                            </div>
+                            <div class="flex items-center gap-4">
+                                <span class="w-10 h-10 border border-brand-gold/30 bg-zinc-900 flex items-center justify-center text-brand-gold rounded font-bold shrink-0">
+                                    <i data-lucide="map-pin" class="w-4 h-4"></i>
+                                </span>
+                                <div>
+                                    <p class="text-[8px] font-mono uppercase text-gray-500">Localização SP</p>
+                                    <p class="text-xs font-bold text-white flex gap-1">São Paulo - SP (Atendimento Nacional)</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <p class="text-[10px] text-gray-500 font-mono mt-10">
+                        * Garantia rígida de proteção de ideias e termos comerciais de propostas enviadas de ponta a ponta.
+                    </p>
+                </div>
+
+                <!-- Form Card Block (Right) -->
+                <div class="lg:col-span-7 bg-brand-darkGray border border-brand-gold/30 rounded-xl p-8 sm:p-10 shadow-2xl relative">
+                    <span class="absolute -top-3.5 left-6 bg-brand-gold text-brand-black font-mono font-bold text-[9px] tracking-widest uppercase px-4 py-1.5 rounded shadow-md">
+                        Pedido Oficial de Diagnóstico Gratuito
+                    </span>
+
+                    <!-- Prefilled setup alert banner info -->
+                    <div id="form-prefilled-alert" class="hidden-element bg-brand-gold/10 border border-brand-gold/45 p-3 rounded mb-6 flex justify-between items-center text-xs">
+                        <span id="form-prefilled-text">Setup Selecionado:</span>
+                        <button onclick="clearFormPrefill()" class="text-[9px] font-mono text-zinc-400 hover:text-white uppercase tracking-wider">[Limpar]</button>
+                    </div>
+
+                    <!-- Client capture form -->
+                    <form id="contact-marketing-form" class="space-y-5" onsubmit="handleLeadSubmit(event)">
+                        
+                        <div>
+                            <label for="lead-name" class="text-[9px] font-mono uppercase tracking-widest text-gray-400 block mb-2 font-bold">Nome Completo *</label>
+                            <input id="lead-name" type="text" required placeholder="Ex: Amanda Albuquerque" class="w-full bg-brand-black border border-white/10 rounded-lg py-3 px-4 text-xs text-white focus:outline-none focus:border-brand-gold transition-all">
+                        </div>
+
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                            <div>
+                                <label for="lead-phone" class="text-[9px] font-mono uppercase tracking-widest text-gray-400 block mb-2 font-bold">WhatsApp Comercial *</label>
+                                <input id="lead-phone" type="tel" required placeholder="Ex: (11) 99876-5432" class="w-full bg-brand-black border border-white/10 rounded-lg py-3 px-4 text-xs text-white focus:outline-none focus:border-brand-gold transition-all">
+                            </div>
+                            <div>
+                                <label for="lead-email" class="text-[9px] font-mono uppercase tracking-widest text-gray-400 block mb-2 font-bold">E-mail Corporativo *</label>
+                                <input id="lead-email" type="email" required placeholder="Ex: amanda@empresa.com" class="w-full bg-brand-black border border-white/10 rounded-lg py-3 px-4 text-xs text-white focus:outline-none focus:border-brand-gold transition-all">
+                            </div>
+                        </div>
+
+                        <div>
+                            <label for="lead-msg" class="text-[9px] font-mono uppercase tracking-widest text-gray-400 block mb-2 font-bold">Descreva resumidamente seu negócio *</label>
+                            <textarea id="lead-msg" rows="4" required placeholder="Escreva quais seções deseja do seu plano ou qual seu foco comercial de leads..." class="w-full bg-brand-black border border-white/10 rounded-lg py-3 px-4 text-xs text-white focus:outline-none focus:border-brand-gold transition-all resize-none"></textarea>
+                        </div>
+
+                        <button id="lead-submit-btn" type="submit" class="w-full py-4 bg-gradient-to-r from-brand-gold via-brand-lightGold to-brand-gold text-brand-black font-extrabold text-xs tracking-widest uppercase rounded flex items-center justify-center gap-2.5">
+                            Solicitar Diagnóstico Gratuito
+                            <i data-lucide="send" class="w-4 h-4"></i>
+                        </button>
+                    </form>
+
+                    <!-- Success Alert state overlay container -->
+                    <div id="form-success-overlay" class="hidden-element absolute inset-0 bg-brand-darkGray rounded-xl p-8 flex flex-col items-center justify-center text-center z-30 space-y-4">
+                        <div class="w-16 h-16 rounded-full bg-green-500/10 border-2 border-green-500 flex items-center justify-center text-green-400 mb-2 animate-bounce">
+                            <i data-lucide="check" class="w-8 h-8 stroke-[3.5px]"></i>
+                        </div>
+                        <h3 class="font-display font-bold text-xl text-white">Mensagem Enviada com Sucesso!</h3>
+                        <p class="text-xs text-gray-300 max-w-sm leading-relaxed">
+                            Parabéns por escolher liderar seu nicho comercial! Sua proposta já está preenchida nas planilhas de diagnóstico prioritário. <strong class="text-brand-gold">Nossa fundadora entrará em contato comercial em menos de 2 horas</strong> pelo WhatsApp.
+                        </p>
+                        <button onclick="closeSuccessOverlay()" class="px-5 py-2.5 bg-white/5 border border-white/15 text-white hover:bg-white/15 text-[10px] uppercase font-mono tracking-widest rounded transition-all mt-4">
+                            [Fechar aviso]
+                        </button>
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-[#070707] border-t border-brand-gold/25 relative text-white text-left text-xs text-gray-400">
+        
+        <!-- Main Footer Links block -->
+        <div class="max-w-7xl mx-auto px-6 py-16 grid grid-cols-1 md:grid-cols-12 gap-12 items-start">
+            
+            <!-- Branding cap -->
+            <div class="md:col-span-5 space-y-4">
+                <div class="flex items-center gap-2.5">
+                    <div class="w-8 h-8 rounded-full border border-brand-gold flex items-center justify-center bg-zinc-900 text-brand-gold">
+                        <i data-lucide="sparkles" class="w-4 h-4"></i>
+                    </div>
+                    <span class="font-display font-bold text-base text-white tracking-widest">
+                        LUMINA<span class="text-brand-gold">.</span>STUDIO
+                    </span>
+                </div>
+                <p class="text-gray-400 leading-relaxed max-w-sm">
+                    Especialista premium no posicionamento de clínicas de estética, corretoras de prestígio, escritórios liberais e comércio local que rejeitam o design digital trivial e exigem alta captação de novos negócios organizados.
+                </p>
+                <p class="text-[10px] font-mono text-brand-gold uppercase tracking-wider block">
+                    "Sua marca brilhando no digital"
+                </p>
+            </div>
+
+            <!-- Fast navigation links -->
+            <div class="md:col-span-3 space-y-4">
+                <h4 class="text-xs uppercase tracking-widest font-mono text-gray-300 font-bold">Navegação</h4>
+                <ul class="space-y-2.5">
+                    <li><a href="#inicio" class="hover:text-brand-gold transition-colors">[Início] Página principal</a></li>
+                    <li><a href="#servicos" class="hover:text-brand-gold transition-colors">[Serviços] Landing Pages & Sites</a></li>
+                    <li><a href="#processo" class="hover:text-brand-gold transition-colors">[Processo] Como agimos por você</a></li>
+                    <li><a href="#portfolio" class="hover:text-brand-gold transition-colors">[Portfólio] Cases desenvolvidos</a></li>
+                    <li><a href="#planos" class="hover:text-brand-gold transition-colors">[Planos] Valores transparentes</a></li>
+                </ul>
+            </div>
+
+            <!-- Contacts lists -->
+            <div class="md:col-span-4 space-y-4">
+                <h4 class="text-xs uppercase tracking-widest font-mono text-gray-300 font-bold">Canais Oficiais</h4>
+                <ul class="space-y-3.5">
+                    <li class="flex items-center gap-2">
+                        <i data-lucide="mail" class="w-4 h-4 text-brand-gold shrink-0"></i>
+                        <span>contato@luminastudio.com.br</span>
+                    </li>
+                    <li class="flex items-center gap-2">
+                        <i data-lucide="phone" class="w-4 h-4 text-brand-gold shrink-0"></i>
+                        <span>+55 (11) 99876-5432</span>
+                    </li>
+                    <li class="text-[10px] text-gray-500 leading-normal leading-relaxed pt-2">
+                        © Atendimento comercial estratégico ativo de segunda à sexta, das 09:00 às 18:00 (Fuso Horário de Brasília).
+                    </li>
+                </ul>
+            </div>
+
+        </div>
+
+        <!-- Trademark footer sub-bar -->
+        <div class="border-t border-white/5 py-8 px-6 bg-brand-black">
+            <div class="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4 text-gray-500 text-[11px]">
+                
+                <div>
+                     © <span id="current-year">2026</span> Lumina Studio. Todos os direitos reservados. CNPJ sob nº 12.345.678/0001-90.
+                </div>
+
+                <div class="flex items-center gap-4">
+                    <!-- ADMIN DIALOG BUTTON (BANCO DE LEADS PLANILHA) -->
+                    <button onclick="openAdminLeadsModal()" class="px-3 py-1 bg-white/5 hover:bg-brand-gold/10 border border-white/10 hover:border-brand-gold/40 text-xs text-white hover:text-brand-gold font-mono tracking-widest uppercase rounded flex items-center gap-1.5 transition-all">
+                        <i data-lucide="key" class="w-3.5 h-3.5 text-brand-gold"></i>
+                        Admin: Banco de Leads (<span id="leads-count-badge">0</span>)
+                    </button>
+                    <span>Lumina Digital Studio Inc.</span>
+                </div>
+
+            </div>
+        </div>
+    </footer>
+
+    <!-- BANCO DE LEADS INTERATIVO ADMINISTRADOR MODAL -->
+    <div id="admin-leads-modal" class="hidden-element fixed inset-0 bg-brand-black/90 backdrop-blur-md z-50 flex items-center justify-center p-4 text-left">
+        <div class="bg-brand-darkGray border-2 border-brand-gold rounded-xl max-w-4xl w-full p-8 shadow-2xl relative max-h-[85vh] flex flex-col justify-between text-white">
+            
+            <button onclick="closeAdminLeadsModal()" class="absolute top-4 right-4 p-2 bg-brand-black border border-white/10 text-gray-400 hover:text-white rounded" aria-label="Fechar painel de controle">
+                <i data-lucide="x" class="w-5 h-5"></i>
+            </button>
+
+            <div>
+                <div class="flex items-center gap-2 mb-2">
+                    <i data-lucide="file-spreadsheet" class="w-5 h-5 text-brand-gold"></i>
+                    <h3 class="font-display font-bold text-xl">Lumina Studio • Painel Secreto de Leads</h3>
+                </div>
+                <p class="text-xs text-gray-400 mb-6 leading-relaxed">
+                    Sincronizador local para fins de controle e testes comerciais. Sempre que um cliente preencher o formulário ou fechar uma proposta na calculadora premium, os dados são salvos localmente e estarão listados em tempo real na planilha abaixo.
+                </p>
+
+                <!-- No elements state -->
+                <div id="admin-no-leads-display" class="border border-dashed border-white/10 p-12 text-center rounded bg-brand-black/40 my-6">
+                    <p class="text-sm text-gray-400">Nenhum pedido de orçamento recebido de forma local ainda.</p>
+                    <p class="text-xs text-gray-500 mt-1">Insira dados de teste no formulário oficial acima para vê-los registrados nesta planilha comercial instantaneamente.</p>
+                </div>
+
+                <!-- Database Leads output list wrapper -->
+                <div id="admin-leads-list" class="overflow-y-auto max-h-[45vh] pr-2 space-y-4 my-6 hidden-element">
+                    <!-- Dinamic rows will go here via Javascript -->
+                </div>
+            </div>
+
+            <!-- Dialog footer -->
+            <div class="pt-6 border-t border-white/5 flex items-center justify-between text-xs text-gray-500 font-mono">
+                <span>Simulador de Planilha CRM Local</span>
+                <button onclick="closeAdminLeadsModal()" class="px-5 py-2.5 bg-white text-brand-black font-semibold uppercase text-xs tracking-wider rounded">
+                    Fechar Painel
+                </button>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- WHATSAPP FLOATING PULSING BUTTON -->
+    <a href="https://api.whatsapp.com/send?phone=5511998765432&text=Olá%20Lumina%20Studio!%20Gostaria%20de%20solicitar%20um%20orçamento%20para%20o%20site%20da%20minha%20empresa." target="_blank" rel="noopener noreferrer" class="fixed bottom-6 right-6 z-40 bg-[#25D366] text-white p-4 rounded-full shadow-[0_10px_30px_rgba(37,211,102,0.4)] hover:shadow-[0_15px_40px_rgba(37,211,102,0.6)] flex items-center justify-center group transition-transform duration-300 hover:scale-110">
+        <!-- Ping ripple borders -->
+        <span class="absolute inset-0 rounded-full bg-[#25D366] animate-ping opacity-40 pointer-events-none"></span>
+        <i data-lucide="message-square" class="w-6 h-6 fill-white text-[#25D366]"></i>
+
+        <!-- Tooltip floating on hover -->
+        <div class="absolute right-14 bg-brand-darkGray border border-[#25D366]/30 text-[#25D366] text-[10px] font-bold font-mono tracking-widest uppercase px-3 py-1.5 rounded shadow-2xl opacity-0 group-hover:opacity-100 transition-opacity duration-300 pointer-events-none whitespace-nowrap">
+            Falar no WhatsApp
+        </div>
+    </a>
+
+
+    <!-- INTERACTIVIDADE PREMIUM JAVASCRIPT -->
+    <script>
+        // Set dynamic current copyright year
+        document.getElementById('current-year').textContent = new Date().getFullYear();
+
+        // 1. MOBILE DRAWER HOVER TOGGLE
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileDrawer = document.getElementById('mobile-drawer');
+        const menuIconOpen = document.getElementById('menu-icon-open');
+        const menuIconClose = document.getElementById('menu-icon-close');
+
+        mobileMenuBtn.addEventListener('click', () => {
+            const isHidden = mobileDrawer.classList.contains('hidden-element');
+            if (isHidden) {
+                mobileDrawer.classList.remove('hidden-element');
+                menuIconOpen.classList.add('hidden-element');
+                menuIconClose.classList.remove('hidden-element');
+            } else {
+                mobileDrawer.classList.add('hidden-element');
+                menuIconOpen.classList.remove('hidden-element');
+                menuIconClose.classList.add('hidden-element');
+            }
+        });
+
+        // Close drawer on click links
+        document.querySelectorAll('.mobile-nav-link').forEach(link => {
+            link.addEventListener('click', () => {
+                mobileDrawer.classList.add('hidden-element');
+                menuIconOpen.classList.remove('hidden-element');
+                menuIconClose.classList.add('hidden-element');
+            });
+        });
+
+        // Header color change on scroll
+        window.addEventListener('scroll', () => {
+            const header = document.getElementById('main-header');
+            if (window.scrollY > 40) {
+                header.classList.add('bg-brand-black/90', 'backdrop-blur-md', 'border-b', 'border-brand-gold/20', 'py-3', 'shadow-lg');
+                header.classList.remove('bg-transparent', 'py-5');
+            } else {
+                header.classList.remove('bg-brand-black/90', 'backdrop-blur-md', 'border-b', 'border-brand-gold/20', 'py-3', 'shadow-lg');
+                header.classList.add('bg-transparent', 'py-5');
+            }
+        });
+
+        // 2. SEARCH SIMULATOR WRITING EFFECT (PROBLEMA)
+        const sampleSearches = [
+            'clínica de estética de luxo perto de mim',
+            'médico particular credibilidade sp',
+            'arquiteto residencial alto padrão',
+            'restaurantes finos avalisados google'
+        ];
+        let currentSearchWordIdx = 0;
+        let charIdx = 0;
+        let isDeleting = false;
+        const searchSimEl = document.getElementById('search-sim-text');
+
+        function typewriteSearch() {
+            const currentString = sampleSearches[currentSearchWordIdx];
+            if (!isDeleting) {
+                searchSimEl.textContent = currentString.substring(0, charIdx + 1);
+                charIdx++;
+                if (charIdx === currentString.length) {
+                    isDeleting = true;
+                    setTimeout(typewriteSearch, 3000); // Wait 3s before deleting text
+                    return;
+                }
+            } else {
+                searchSimEl.textContent = currentString.substring(0, charIdx - 1);
+                charIdx--;
+                if (charIdx === 0) {
+                    isDeleting = false;
+                    currentSearchWordIdx = (currentSearchWordIdx + 1) % sampleSearches.length;
+                }
+            }
+            setTimeout(typewriteSearch, isDeleting ? 30 : 60);
+        }
+        // Start typing logic loops
+        setTimeout(typewriteSearch, 1000);
+
+
+        // 3. PORTFOLIO CASE CATEGORIES FILTERING
+        function filterPortfolio(category) {
+            // Manage visual toggle of filter tag buttons
+            document.querySelectorAll('.filter-tab-btn').forEach(btn => {
+                btn.className = 'filter-tab-btn px-5 py-2 rounded font-mono text-xs uppercase tracking-wider transition-all border bg-zinc-900 text-gray-400 border-white/5 hover:text-white hover:border-brand-gold/40';
+            });
+            const activeBtn = document.getElementById(`filter-btn-${category}`);
+            if (activeBtn) {
+                activeBtn.className = 'filter-tab-btn px-5 py-2 rounded font-mono text-xs uppercase tracking-wider transition-all border bg-brand-gold text-brand-black border-brand-gold font-semibold';
+            }
+
+            // Filter actual cards
+            document.querySelectorAll('.portfolio-item-card').forEach(card => {
+                if (category === 'todos' || card.getAttribute('data-category') === category) {
+                    card.classList.remove('hidden-element');
+                } else {
+                    card.classList.add('hidden-element');
+                }
+            });
+        }
+
+
+        // 4. INTERACTIVE DYNAMIC PRICING COMBOS CALCULATOR
+        let calSelectedBaseValue = 'presenca_digital';
+        let calSelectedBasePrice = 297;
+        let calSelectedDayCount = 7;
+        let calSelectedAddons = []; // Array of ids
+
+        function selectCalBasePlan(id, price, days) {
+            calSelectedBaseValue = id;
+            calSelectedBasePrice = price;
+            calSelectedDayCount = days;
+
+            // Visual check toggles on columns buttons
+            ['essencial', 'presenca_digital', 'profissional'].forEach(planId => {
+                const el = document.getElementById(`cal-base-${planId}`);
+                if (planId === id) {
+                    el.className = 'p-3 text-left border rounded transition-all duration-200 bg-brand-gold/10 border-brand-gold text-brand-gold';
+                } else {
+                    el.className = 'p-3 text-left border rounded transition-all duration-200 bg-brand-black/40 border-white/5 text-gray-300 hover:border-white/15';
+                }
+            });
+
+            recalculatePricingTotals();
+        }
+
+        function toggleCalAddon(id, price, days) {
+            const index = calSelectedAddons.indexOf(id);
+            const cardEl = document.getElementById(`cal-addon-card-${id}`);
+            const checkEl = document.getElementById(`cal-addon-check-${id}`);
+
+            if (index > -1) {
+                // Delete addon
+                calSelectedAddons.splice(index, 1);
+                cardEl.className = 'flex items-center justify-between p-3.5 border border-white/5 rounded bg-brand-black/40 hover:border-brand-gold/40 cursor-pointer transition-all';
+                checkEl.className = 'w-5 h-5 rounded border border-white/20 flex items-center justify-center text-transparent bg-transparent transition-colors';
+            } else {
+                // Insert addon
+                calSelectedAddons.push(id);
+                cardEl.className = 'flex items-center justify-between p-3.5 border border-brand-gold/40 rounded bg-brand-gold/5 hover:border-brand-gold/40 cursor-pointer transition-all';
+                checkEl.className = 'w-5 h-5 rounded border border-brand-gold bg-brand-gold flex items-center justify-center text-brand-black transition-colors font-bold';
+            }
+
+            recalculatePricingTotals();
+        }
+
+        function recalculatePricingTotals() {
+            let addOnTotalPrice = 0;
+            let addOnTotalDays = 0;
+
+            calSelectedAddons.forEach(addonId => {
+                if (addonId === 'seo_avancado') { addOnTotalPrice += 150; addOnTotalDays += 5; }
+                if (addonId === 'copywriting') { addOnTotalPrice += 180; addOnTotalDays += 3; }
+                if (addonId === 'crm_whatsapp') { addOnTotalPrice += 99; addOnTotalDays += 1; }
+            });
+
+            const finalPrice = calSelectedBasePrice + addOnTotalPrice;
+            const finalDays = calSelectedDayCount + addOnTotalDays;
+
+            // Update DOM totals elements
+            document.getElementById('vis-calc-price').textContent = finalPrice;
+            document.getElementById('vis-addons-count').textContent = `${calSelectedAddons.length} selecionados`;
+            document.getElementById('vis-addons-time').textContent = `~ ${finalDays} dias úteis`;
+
+            // Translate pretty name for display
+            let baseLabel = 'Plano Presença Digital';
+            if (calSelectedBaseValue === 'essencial') baseLabel = 'Plano Essencial';
+            if (calSelectedBaseValue === 'profissional') baseLabel = 'Plano Profissional';
+            document.getElementById('vis-base-name').textContent = baseLabel;
+        }
+
+        function submitCalculatorResultToForm() {
+            let baseLabel = 'Plano Presença Digital';
+            if (calSelectedBaseValue === 'essencial') baseLabel = 'Plano Essencial';
+            if (calSelectedBaseValue === 'profissional') baseLabel = 'Plano Profissional';
+
+            let priceText = document.getElementById('vis-calc-price').textContent;
+            let finalSelectionMsg = `${baseLabel} (+${calSelectedAddons.length} opcionais)`;
+
+            prefillContactForm(finalSelectionMsg, parseInt(priceText));
+            
+            // Smoothly scroll down view to lead form capturing rows
+            document.getElementById('contato').scrollIntoView({ behavior: 'smooth' });
+        }
+
+
+        // 5. CONTACT SETUP PREFILL AND FORM FLOW CONTROL
+        let activePrefilledPlan = "";
+
+        function prefillContactForm(planName, price = null) {
+            activePrefilledPlan = planName;
+            const alertBox = document.getElementById('form-prefilled-alert');
+            const alertText = document.getElementById('form-prefilled-text');
+            const msgInput = document.getElementById('lead-msg');
+
+            alertBox.classList.remove('hidden-element');
+            
+            let prefillText = `Interesse Comercial: ${planName}`;
+            if (price) {
+                prefillText += ` | Investimento estimado: R$ ${price}`;
+            }
+            alertText.textContent = prefillText;
+
+            // Fill text message placeholder with persuasive custom texts
+            msgInput.value = `Olá Lumina Studio! Gostaria de agendar o diagnóstico gratuito para o meu projeto do "${planName}". Minha empresa busca expandir as ações digitais e consolidar nosso design de marca de forma profissional em alto padrão.`;
+        }
+
+        function clearFormPrefill() {
+            activePrefilledPlan = "";
+            document.getElementById('form-prefilled-alert').classList.add('hidden-element');
+            document.getElementById('lead-msg').value = "";
+        }
+
+        // Submitting leads form processing and local storage serialization
+        function handleLeadSubmit(event) {
+            event.preventDefault();
+
+            const name = document.getElementById('lead-name').value;
+            const phone = document.getElementById('lead-phone').value;
+            const email = document.getElementById('lead-email').value;
+            const msg = document.getElementById('lead-msg').value;
+
+            const submitBtn = document.getElementById('lead-submit-btn');
+            submitBtn.disabled = true;
+            submitBtn.textContent = 'Agendando envio...';
+
+            setTimeout(() => {
+                // Get existing records
+                let existingLeadsRaw = localStorage.getItem('lumina_studio_quotes');
+                let existingLeads = [];
+                if (existingLeadsRaw) {
+                    try { existingLeads = JSON.parse(existingLeadsRaw); } catch(err) { existingLeads = []; }
+                }
+
+                // Append new lead
+                const newLead = {
+                    id: Math.random().toString(36).substring(2, 9).toUpperCase(),
+                    name,
+                    phone,
+                    email,
+                    message: msg,
+                    selectedPlan: activePrefilledPlan || 'Orçamento Geral',
+                    totalPrice: calSelectedBasePrice, // Fallback base price matching active calculator setup
+                    totalDays: calSelectedDayCount,
+                    date: new Date().toISOString()
+                };
+
+                existingLeads.unshift(newLead);
+                localStorage.setItem('lumina_studio_quotes', JSON.stringify(existingLeads));
+
+                // Restore button states
+                submitBtn.disabled = false;
+                submitBtn.innerHTML = `Solicitar Diagnóstico Gratuito <i data-lucide="send" class="w-4 h-4"></i>`;
+                lucide.createIcons();
+
+                // Trigger Success overlay popup
+                document.getElementById('form-success-overlay').classList.remove('hidden-element');
+
+                // Clear fields
+                document.getElementById('lead-name').value = "";
+                document.getElementById('lead-phone').value = "";
+                document.getElementById('lead-email').value = "";
+                document.getElementById('lead-msg').value = "";
+                clearFormPrefill();
+
+                // Refresh badge counters
+                updateBadgeLeadCounter();
+
+            }, 1200);
+        }
+
+        function closeSuccessOverlay() {
+            document.getElementById('form-success-overlay').classList.add('hidden-element');
+        }
+
+
+        // 6. HIDDEN ADMIN LEADS PANEL SERIALIZER CONTROLS
+        function openAdminLeadsModal() {
+            const modal = document.getElementById('admin-leads-modal');
+            const noLeadsDisplay = document.getElementById('admin-no-leads-display');
+            const leadsListDisplay = document.getElementById('admin-leads-list');
+
+            modal.classList.remove('hidden-element');
+
+            // Load items from local storage database
+            const leadsRaw = localStorage.getItem('lumina_studio_quotes');
+            let leads = [];
+            if (leadsRaw) {
+                try { leads = JSON.parse(leadsRaw); } catch(e) { leads = []; }
+            }
+
+            if (leads.length === 0) {
+                noLeadsDisplay.classList.remove('hidden-element');
+                leadsListDisplay.classList.add('hidden-element');
+            } else {
+                noLeadsDisplay.classList.add('hidden-element');
+                leadsListDisplay.classList.remove('hidden-element');
+                
+                // Construct and output dynamic listings blocks
+                leadsListDisplay.innerHTML = "";
+                leads.forEach(lead => {
+                    const row = document.createElement('div');
+                    row.className = 'bg-brand-black/90 border border-white/15 p-5 rounded-lg flex flex-col sm:flex-row justify-between items-start sm:items-center gap-4 relative-grid';
+                    row.innerHTML = `
+                        <div class="flex-1">
+                            <div class="flex items-center gap-2 mb
